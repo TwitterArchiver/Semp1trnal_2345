@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2116846019464090046",
+    "created_at": "2026-11-02T13:37:31.000Z",
+    "display_text_range": [
+      10,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T14:37:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117249749422317626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2100559458388811776",
+          "start": 0,
+          "username": "chi77egg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117249749422317626",
+    "in_reply_to_user_id": "2100559458388811776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116846019464090046",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chi77egg 打 真的不疼呀我觉得 还可以减肥"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2116846019464090046",
+        "created_at": "2026-11-02T13:37:31.000Z",
+        "display_text_range": [
+          10,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T14:37:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117249749422317626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2100559458388811776",
+              "start": 0,
+              "username": "chi77egg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117249749422317626",
+        "in_reply_to_user_id": "2100559458388811776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116846019464090046",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chi77egg 打 真的不疼呀我觉得 还可以减肥"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100559458388811776",
+        "conversation_id": "2116846019464090046",
+        "created_at": "2026-11-01T10:53:14.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:53:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116846019464090046"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qaq_anan/statu…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/qaq_anan/status/2116564759315456351",
+              "start": 20,
+              "url": "https://t.co/jY5GDFfLja"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116846019464090046",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 77,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116564759315456351",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这就是我的舌钉种草点呀，，但是我不敢打 https://t.co/jY5GDFfLja"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117249749422317626",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1586,
+          "following_count": 91,
+          "like_count": 19122,
+          "listed_count": 3,
+          "media_count": 756,
+          "tweet_count": 6634
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T12:18:23.000Z",
+        "description": "昨天，今天，明天，又有什么区别呢。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/chicken527ovo",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/chicken527ovo",
+                "start": 0,
+                "url": "https://t.co/CMr0HhUxT8"
+              }
+            ]
+          }
+        },
+        "id": "2100559458388811776",
+        "is_identity_verified": false,
+        "location": "锁推不要关注我！匿名箱↓",
+        "most_recent_tweet_id": "2117191822535782486",
+        "name": "山雀",
+        "pinned_tweet_id": "2105131879691341898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100559458388811776/1790483386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108481151413440512/BYHKrakC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 30,
+          "like_count": 344,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 222
+        },
+        "url": "https://t.co/CMr0HhUxT8",
+        "username": "chi77egg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2121202012318847350",
+    "created_at": "2026-11-13T16:27:13.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:27:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121278721516859793"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1734982674593501189",
+          "start": 0,
+          "username": "gexry23454"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121278721516859793",
+    "in_reply_to_user_id": "1734982674593501189",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121202012318847350",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gexry23454 卧槽这个太好抽了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121202002474749952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAF-45a0AAdZJa.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2121202012318847350",
+        "created_at": "2026-11-13T16:27:13.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:27:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121278721516859793"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1734982674593501189",
+              "start": 0,
+              "username": "gexry23454"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121278721516859793",
+        "in_reply_to_user_id": "1734982674593501189",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121202012318847350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gexry23454 卧槽这个太好抽了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121202002474749952"
+          ]
+        },
+        "author_id": "1734982674593501189",
+        "conversation_id": "2121202012318847350",
+        "created_at": "2026-11-13T11:22:24.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:22:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121202012318847350"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6vntfaLIxO",
+              "end": 29,
+              "expanded_url": "https://x.com/gexry23454/status/2121202012318847350/photo/1",
+              "media_key": "3_2121202002474749952",
+              "start": 6,
+              "url": "https://t.co/6vntfaLIxO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121202012318847350",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121202002474749952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 586,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真爱降临！ https://t.co/6vntfaLIxO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121278721516859793",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1582,
+          "following_count": 88,
+          "like_count": 19366,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6769
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-13T17:04:50.000Z",
+        "description": "妈的这里是地狱吗",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gexry",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gexry",
+                "start": 0,
+                "url": "https://t.co/mwSrRQlsRa"
+              }
+            ]
+          }
+        },
+        "id": "1734982674593501189",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2121256573955952802",
+        "name": "gexry",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1734982674593501189/1784398894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875742782511304704/vHy_WszN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 377,
+          "following_count": 268,
+          "like_count": 2424,
+          "listed_count": 2,
+          "media_count": 90,
+          "tweet_count": 844
+        },
+        "url": "https://t.co/mwSrRQlsRa",
+        "username": "gexry23454",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2119805327000633534",
+    "created_at": "2026-11-09T16:41:43.000Z",
+    "display_text_range": [
+      10,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T17:41:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119832819568619777"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1939704603882504193",
+          "start": 0,
+          "username": "bushi11f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119832819568619777",
+    "in_reply_to_user_id": "1939704603882504193",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119805327000633534",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bushi11f 我买了一个毛绒玩具的热水袋特别可爱 而且不烫还保温 二十个小时里面还是温的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2119805327000633534",
+        "created_at": "2026-11-09T16:41:43.000Z",
+        "display_text_range": [
+          10,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:41:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119832819568619777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1939704603882504193",
+              "start": 0,
+              "username": "bushi11f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119832819568619777",
+        "in_reply_to_user_id": "1939704603882504193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119805327000633534",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bushi11f 我买了一个毛绒玩具的热水袋特别可爱 而且不烫还保温 二十个小时里面还是温的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939704603882504193",
+        "conversation_id": "2119805327000633534",
+        "created_at": "2026-11-09T14:52:28.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:52:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119805327000633534"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119805327000633534",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 319,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我操特别冷啊。我用上热水袋了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119832819568619777",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1586,
+          "following_count": 87,
+          "like_count": 19278,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6719
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-30T15:17:06.000Z",
+        "description": "该用户是个angel",
+        "id": "1939704603882504193",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119831967718055982",
+        "name": "11f",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939704603882504193/1775408063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103551697524346880/HP4i1LEQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4648,
+          "following_count": 89,
+          "like_count": 2550,
+          "listed_count": 7,
+          "media_count": 766,
+          "tweet_count": 5302
+        },
+        "url": "",
+        "username": "bushi11f",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

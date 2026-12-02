@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2125527701893394634",
+    "created_at": "2026-11-25T11:45:36.000Z",
+    "display_text_range": [
+      10,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T12:45:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125556505315553452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1939704603882504193",
+          "start": 0,
+          "username": "bushi11f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125556505315553452",
+    "in_reply_to_user_id": "1939704603882504193",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125527701893394634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bushi11f 一直把自己穷挂在嘴边就是在乞讨 我就这么讲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125527684650614784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9kKuvbwAAQkj_.jpg",
+        "width": 969
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125527684658962432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9kKuxbIAAzMtH.jpg",
+        "width": 957
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2125527701893394634",
+        "created_at": "2026-11-25T11:45:36.000Z",
+        "display_text_range": [
+          10,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:45:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125556505315553452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1939704603882504193",
+              "start": 0,
+              "username": "bushi11f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125556505315553452",
+        "in_reply_to_user_id": "1939704603882504193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125527701893394634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bushi11f 一直把自己穷挂在嘴边就是在乞讨 我就这么讲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125527684650614784",
+            "3_2125527684658962432"
+          ]
+        },
+        "author_id": "1939704603882504193",
+        "conversation_id": "2125527701893394634",
+        "created_at": "2026-11-25T09:51:09.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125527701893394634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tcvPy89kYf",
+              "end": 59,
+              "expanded_url": "https://x.com/bushi11f/status/2125527701893394634/photo/1",
+              "media_key": "3_2125527684650614784",
+              "start": 36,
+              "url": "https://t.co/tcvPy89kYf"
+            },
+            {
+              "display_url": "pic.x.com/tcvPy89kYf",
+              "end": 59,
+              "expanded_url": "https://x.com/bushi11f/status/2125527701893394634/photo/2",
+              "media_key": "3_2125527684658962432",
+              "start": 36,
+              "url": "https://t.co/tcvPy89kYf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125527701893394634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125527684650614784"
+          },
+          {
+            "media_key": "3_2125527684658962432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 140,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我操你们能懂吗太jb傻逼啊为啥要一直说吃不起喝不起 怕人家不知道自己穷 https://t.co/tcvPy89kYf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125556505315553452",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1619,
+          "following_count": 86,
+          "like_count": 19676,
+          "listed_count": 2,
+          "media_count": 776,
+          "tweet_count": 7015
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-30T15:17:06.000Z",
+        "description": "该用户是个angel",
+        "id": "1939704603882504193",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125540106895511602",
+        "name": "11f",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939704603882504193/1775408063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103551697524346880/HP4i1LEQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4703,
+          "following_count": 100,
+          "like_count": 3108,
+          "listed_count": 7,
+          "media_count": 812,
+          "tweet_count": 5951
+        },
+        "url": "",
+        "username": "bushi11f",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2118964911996895717",
+    "created_at": "2026-11-07T07:23:00.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T08:23:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118967438075482533"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1926589725189476352",
+          "start": 0,
+          "username": "sandyyyy0922"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118967438075482533",
+    "in_reply_to_user_id": "1926589725189476352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118964911996895717",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sandyyyy0922 耳环 肯定很帅"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118964897711001601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgTWQOWEAE9BhB.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118964897706868736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgTWQNXAAAF5i1.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2118964911996895717",
+        "created_at": "2026-11-07T07:23:00.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:23:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118967438075482533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1926589725189476352",
+              "start": 0,
+              "username": "sandyyyy0922"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118967438075482533",
+        "in_reply_to_user_id": "1926589725189476352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118964911996895717",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sandyyyy0922 耳环 肯定很帅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118964897711001601",
+            "3_2118964897706868736"
+          ]
+        },
+        "author_id": "1926589725189476352",
+        "conversation_id": "2118964911996895717",
+        "created_at": "2026-11-07T07:12:58.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118964911996895717"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6jukCB5MTZ",
+              "end": 59,
+              "expanded_url": "https://x.com/sandyyyy0922/status/2118964911996895717/photo/1",
+              "media_key": "3_2118964897711001601",
+              "start": 36,
+              "url": "https://t.co/6jukCB5MTZ"
+            },
+            {
+              "display_url": "pic.x.com/6jukCB5MTZ",
+              "end": 59,
+              "expanded_url": "https://x.com/sandyyyy0922/status/2118964911996895717/photo/1",
+              "media_key": "3_2118964897706868736",
+              "start": 36,
+              "url": "https://t.co/6jukCB5MTZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118964911996895717",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118964897711001601"
+          },
+          {
+            "media_key": "3_2118964897706868736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 50,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "闺蜜们你们觉得我的长相和风格适合戴耳钉还是耳环呢。我特别想试一下这种呀 https://t.co/6jukCB5MTZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118967438075482533",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1593,
+          "following_count": 89,
+          "like_count": 19237,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6701
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-25T10:42:55.000Z",
+        "description": "🇨🇦｜废话+照片随机掉落+恋爱碎片（啥都发点｜07天秤｜叫我M豆或者豆就好｜Bisexual｜infj｜有老公/男友/哥哥/宝宝（同一个人）｜另一个豆@woxihuandaMdou",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 75,
+                "username": "woxihuandaMdou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "brothergo.com//lcel46/web?t=…",
+                "end": 23,
+                "expanded_url": "https://www.brothergo.com//lcel46/web?t=1780027673",
+                "start": 0,
+                "url": "https://t.co/9CCewqeQrj"
+              }
+            ]
+          }
+        },
+        "id": "1926589725189476352",
+        "is_identity_verified": false,
+        "location": "M豆星",
+        "most_recent_tweet_id": "2118964911996895717",
+        "name": "黄色大M豆🫘",
+        "pinned_tweet_id": "2058565041256063190",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1926589725189476352/1771819086",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926595280301875202/aWTzMjuv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2343,
+          "following_count": 340,
+          "like_count": 5162,
+          "listed_count": 2,
+          "media_count": 456,
+          "tweet_count": 4600
+        },
+        "url": "https://t.co/9CCewqeQrj",
+        "username": "sandyyyy0922",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

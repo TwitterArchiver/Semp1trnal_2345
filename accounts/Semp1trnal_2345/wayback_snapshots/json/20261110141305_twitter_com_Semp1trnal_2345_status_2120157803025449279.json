@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2119747359387324923",
+    "created_at": "2026-11-10T14:13:05.000Z",
+    "display_text_range": [
+      11,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T15:13:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120157803025449279"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2117982016713240576",
+          "start": 0,
+          "username": "ei0001314"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120157803025449279",
+    "in_reply_to_user_id": "2117982016713240576",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119747359387324923",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ei0001314 我就是觉得一边卖裸照收门槛一边宣传大女主思想的很傻逼啊 人格分裂了一样"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2119747359387324923].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2119747359387324923",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2119747359387324923"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2119747359387324923",
+        "created_at": "2026-11-10T14:13:05.000Z",
+        "display_text_range": [
+          11,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:13:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120157803025449279"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2117982016713240576",
+              "start": 0,
+              "username": "ei0001314"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120157803025449279",
+        "in_reply_to_user_id": "2117982016713240576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119747359387324923",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ei0001314 我就是觉得一边卖裸照收门槛一边宣传大女主思想的很傻逼啊 人格分裂了一样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120157803025449279",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1587,
+          "following_count": 88,
+          "like_count": 19302,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6731
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-04T14:08:55.000Z",
+        "description": "",
+        "id": "2117982016713240576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118336027446395226",
+        "name": "oOibrd",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117983269870579712/0iI17Bpd_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 25,
+          "like_count": 338,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 36
+        },
+        "url": "",
+        "username": "ei0001314",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

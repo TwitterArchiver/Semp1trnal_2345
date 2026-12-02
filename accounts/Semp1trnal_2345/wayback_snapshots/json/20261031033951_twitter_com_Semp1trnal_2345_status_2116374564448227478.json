@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2116374564448227478",
+    "created_at": "2026-10-31T03:39:51.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T04:39:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116374564448227478"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xlx1621246/sta…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/xlx1621246/status/2115548956478652550",
+          "start": 17,
+          "url": "https://t.co/6HOtkR5RAr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116374564448227478",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115548956478652550",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "含金量堪比我学生会发来的面试通知 https://t.co/6HOtkR5RAr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115548949251760128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvwj4kaIAAoYYI.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2116374564448227478",
+        "created_at": "2026-10-31T03:39:51.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T04:39:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116374564448227478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xlx1621246/sta…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/xlx1621246/status/2115548956478652550",
+              "start": 17,
+              "url": "https://t.co/6HOtkR5RAr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116374564448227478",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115548956478652550",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "含金量堪比我学生会发来的面试通知 https://t.co/6HOtkR5RAr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115548949251760128"
+          ]
+        },
+        "author_id": "1969047415782318080",
+        "conversation_id": "2115548956478652550",
+        "created_at": "2026-10-28T20:59:10.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:59:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115548956478652550"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 65,
+              "start": 61,
+              "tag": "sub"
+            },
+            {
+              "end": 71,
+              "start": 67,
+              "tag": "dom"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mGGyVYF0rz",
+              "end": 95,
+              "expanded_url": "https://x.com/xlx1621246/status/2115548956478652550/photo/1",
+              "media_key": "3_2115548949251760128",
+              "start": 72,
+              "url": "https://t.co/mGGyVYF0rz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115548956478652550",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115548949251760128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 346336,
+          "like_count": 763,
+          "quote_count": 137,
+          "reply_count": 323,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "感觉至今我对sub最大的实质性帮助就是给她内推进了校内一个很轻松的行政岗面试，能让她有一个让自己变得更好的机会我也会满足\n#sub  #dom https://t.co/mGGyVYF0rz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116374564448227478",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1591,
+          "following_count": 91,
+          "like_count": 19130,
+          "listed_count": 3,
+          "media_count": 755,
+          "tweet_count": 6587
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-19T14:34:42.000Z",
+        "description": "没必要和低认知的人解释\n186 75kg\n博士在读\n欢迎咨询，希望可以解答你的问题",
+        "id": "1969047415782318080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115833762726707229",
+        "name": "要多发sci",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110307213248204800/eD9B78qT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 375,
+          "following_count": 10,
+          "like_count": 500,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "xlx1621246",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2117256944155336796",
+    "created_at": "2026-11-02T14:06:06.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:06:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117256944155336796"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2049130762210070528",
+          "start": 3,
+          "username": "SpringlRain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117256944155336796",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 64
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116934145314361541",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SpringlRain: 我的痛苦来源之一就是我渴望纯粹的爱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2117256944155336796",
+        "created_at": "2026-11-02T14:06:06.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:06:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117256944155336796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2049130762210070528",
+              "start": 3,
+              "username": "SpringlRain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117256944155336796",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116934145314361541",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SpringlRain: 我的痛苦来源之一就是我渴望纯粹的爱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2049130762210070528",
+        "conversation_id": "2116934145314361541",
+        "created_at": "2026-11-01T16:43:25.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T17:43:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116934145314361541"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116934145314361541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 5832,
+          "like_count": 261,
+          "quote_count": 2,
+          "reply_count": 25,
+          "retweet_count": 64
+        },
+        "reply_settings": "everyone",
+        "text": "我的痛苦来源之一就是我渴望纯粹的爱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117256944155336796",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1586,
+          "following_count": 91,
+          "like_count": 19124,
+          "listed_count": 3,
+          "media_count": 757,
+          "tweet_count": 6642
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-28T14:20:20.000Z",
+        "description": "梦想是成为成功修炼无情道的高手\n喜欢包容的人\n智力素质不详 全看心情\n想发情的不要私信我OK？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qwertyuiop36582",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qwertyuiop36582",
+                "start": 0,
+                "url": "https://t.co/9A6jS9Qp9X"
+              }
+            ]
+          }
+        },
+        "id": "2049130762210070528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117247563778974170",
+        "name": "昨天我的孩子气",
+        "pinned_tweet_id": "2114939314190827646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2049130762210070528/1791534071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114939178320580608/djQDseV1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1163,
+          "following_count": 106,
+          "like_count": 10144,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 2947
+        },
+        "url": "https://t.co/9A6jS9Qp9X",
+        "username": "SpringlRain",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

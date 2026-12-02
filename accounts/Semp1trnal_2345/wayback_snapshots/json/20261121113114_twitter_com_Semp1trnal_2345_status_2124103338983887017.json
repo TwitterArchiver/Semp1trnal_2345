@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2124103338983887017",
+    "created_at": "2026-11-21T11:31:14.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:31:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124103338983887017"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cold_yea72690/…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/cold_yea72690/status/2124094819815584239",
+          "start": 16,
+          "url": "https://t.co/hHfNaDfBFQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124103338983887017",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124094819815584239",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你们可以骂他吗我不会骂人求代骂 https://t.co/hHfNaDfBFQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2124103338983887017",
+        "created_at": "2026-11-21T11:31:14.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:31:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124103338983887017"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cold_yea72690/…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/cold_yea72690/status/2124094819815584239",
+              "start": 16,
+              "url": "https://t.co/hHfNaDfBFQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124103338983887017",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124094819815584239",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们可以骂他吗我不会骂人求代骂 https://t.co/hHfNaDfBFQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1833338520385294340",
+        "conversation_id": "2124072400711192982",
+        "created_at": "2026-11-21T10:57:23.000Z",
+        "display_text_range": [
+          17,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:57:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124094819815584239"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1970515784762859520",
+              "start": 0,
+              "username": "Semp1trnal_2345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124094819815584239",
+        "in_reply_to_user_id": "1970515784762859520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124072400711192982",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Semp1trnal_2345 纳尼你妈大逼啊这死妈猪脸恶心死了操你妈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124103338983887017",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 85,
+          "like_count": 19487,
+          "listed_count": 2,
+          "media_count": 767,
+          "tweet_count": 6869
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-10T02:55:48.000Z",
+        "description": "",
+        "id": "1833338520385294340",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124102788900647086",
+        "name": "121god",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1833338520385294340/1765989019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001329068797546498/qHpzvVFz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 2,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "cold_yea72690",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

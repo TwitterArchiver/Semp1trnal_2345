@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2126355302186623303",
+    "created_at": "2026-11-27T16:58:14.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:58:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126359959348883602"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2100559458388811776",
+          "start": 0,
+          "username": "tarooti77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126359959348883602",
+    "in_reply_to_user_id": "2100559458388811776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126355302186623303",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tarooti77 好像是在勾引我"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30177,
+        "height": 1920,
+        "media_key": "13_2126355160175927296",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126355160175927296/img/dYNh3zltvTL65z-y.jpg",
+        "public_metrics": {
+          "view_count": 8
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126355160175927296/vid/avc1/320x604/endx5nC20vNymEVk.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126355160175927296/vid/avc1/480x906/KNsT0v6D3pUe57nW.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126355160175927296/vid/avc1/720x1360/XSrzzRyUcTqCAHl_.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126355160175927296/pl/9kNU_4bXzU1ZghZW.m3u8?tag=14"
+          }
+        ],
+        "width": 1016
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2126355302186623303",
+        "created_at": "2026-11-27T16:58:14.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:58:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126359959348883602"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2100559458388811776",
+              "start": 0,
+              "username": "tarooti77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126359959348883602",
+        "in_reply_to_user_id": "2100559458388811776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126355302186623303",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tarooti77 好像是在勾引我"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126355160175927296"
+          ]
+        },
+        "author_id": "2100559458388811776",
+        "conversation_id": "2126355302186623303",
+        "created_at": "2026-11-27T16:39:44.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:39:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126355302186623303"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uE7JXT0aFn",
+              "end": 29,
+              "expanded_url": "https://x.com/tarooti77/status/2126355302186623303/video/1",
+              "media_key": "13_2126355160175927296",
+              "start": 6,
+              "url": "https://t.co/uE7JXT0aFn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126355302186623303",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126355160175927296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谁想亲亲我 https://t.co/uE7JXT0aFn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126359959348883602",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1624,
+          "following_count": 86,
+          "like_count": 19807,
+          "listed_count": 2,
+          "media_count": 778,
+          "tweet_count": 7054
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T12:18:23.000Z",
+        "description": "我是蛋蛋呀 前世@iluvTvT_7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "iluvTvT_7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/chicken527ovo",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/chicken527ovo",
+                "start": 0,
+                "url": "https://t.co/CMr0HhUxT8"
+              }
+            ]
+          }
+        },
+        "id": "2100559458388811776",
+        "is_identity_verified": false,
+        "location": "锁推不要关注我！匿名箱↓",
+        "most_recent_tweet_id": "2126355302186623303",
+        "name": "山雀",
+        "pinned_tweet_id": "2105131879691341898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100559458388811776/1795712310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122529877601701888/9NUnmVJy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 41,
+          "like_count": 1676,
+          "listed_count": 1,
+          "media_count": 62,
+          "tweet_count": 547
+        },
+        "url": "https://t.co/CMr0HhUxT8",
+        "username": "tarooti77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

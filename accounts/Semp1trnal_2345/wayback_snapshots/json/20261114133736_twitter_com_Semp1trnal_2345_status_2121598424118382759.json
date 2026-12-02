@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2121214350442840443",
+    "created_at": "2026-11-14T13:37:36.000Z",
+    "display_text_range": [
+      11,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T14:37:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121598424118382759"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "91211654",
+          "start": 0,
+          "username": "Cocoa_0v0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121598424118382759",
+    "in_reply_to_user_id": "91211654",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121214350442840443",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cocoa_0v0 为啥子和可可面坤的不是我嘛！"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2121214350442840443].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2121214350442840443",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2121214350442840443"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2121214350442840443",
+        "created_at": "2026-11-14T13:37:36.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T14:37:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121598424118382759"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "91211654",
+              "start": 0,
+              "username": "Cocoa_0v0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121598424118382759",
+        "in_reply_to_user_id": "91211654",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121214350442840443",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cocoa_0v0 为啥子和可可面坤的不是我嘛！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121598424118382759",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1581,
+          "following_count": 88,
+          "like_count": 19419,
+          "listed_count": 2,
+          "media_count": 760,
+          "tweet_count": 6781
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-19T22:44:29.000Z",
+        "description": "Bear both love and hate in mind.",
+        "id": "91211654",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115625694839595149",
+        "name": "Cocoa_beans",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 76,
+          "like_count": 688,
+          "listed_count": 0,
+          "media_count": 287,
+          "tweet_count": 1099
+        },
+        "url": "",
+        "username": "Cocoa_0v0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

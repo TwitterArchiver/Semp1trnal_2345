@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2116112175848919549",
+    "created_at": "2026-10-30T10:17:12.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T11:17:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116112175848919549"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1947259806009659392",
+          "start": 3,
+          "username": "4evertoyou_112"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116112175848919549",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 58
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115695599425032485",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4evertoyou_112: 我没有开始频繁找你 你不找我 我也不找你 我们就一直赌气吧 我们之间距离越来越远 这就是你想要的吧？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2116112175848919549",
+        "created_at": "2026-10-30T10:17:12.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:17:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116112175848919549"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1947259806009659392",
+              "start": 3,
+              "username": "4evertoyou_112"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116112175848919549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 58
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115695599425032485",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4evertoyou_112: 我没有开始频繁找你 你不找我 我也不找你 我们就一直赌气吧 我们之间距离越来越远 这就是你想要的吧？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947259806009659392",
+        "conversation_id": "2115695599425032485",
+        "created_at": "2026-10-29T06:41:53.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T07:41:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115695599425032485"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115695599425032485",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 7734,
+          "like_count": 362,
+          "quote_count": 4,
+          "reply_count": 17,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "我没有开始频繁找你 你不找我 我也不找你 我们就一直赌气吧 我们之间距离越来越远 这就是你想要的吧？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116112175848919549",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1589,
+          "following_count": 90,
+          "like_count": 19111,
+          "listed_count": 3,
+          "media_count": 755,
+          "tweet_count": 6584
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T11:38:25.000Z",
+        "description": "温良女子 是个好人 智力低素质低喜欢发牢骚 \n精力低不闲聊  祝你们天使好心人都善人有善报呀\n我是一个网蛆，我没人陪，我是一个网蛆，我没人倾诉，我是一个网蛆，我没人关心，我是一个网蛆，我没人在乎",
+        "id": "1947259806009659392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116070975565353317",
+        "name": "4evertoyou_112",
+        "pinned_tweet_id": "2113318479705071663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947259806009659392/1792044180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112239273596325888/X2AZcQ-t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 17,
+          "like_count": 2008,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 1001
+        },
+        "url": "",
+        "username": "4evertoyou_112",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

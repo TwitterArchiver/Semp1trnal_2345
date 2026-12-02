@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2125381880761770203",
+    "created_at": "2026-11-25T00:55:03.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T01:55:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125392789500526838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2100559458388811776",
+          "start": 0,
+          "username": "tarooti77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125392789500526838",
+    "in_reply_to_user_id": "2100559458388811776",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125381880761770203",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tarooti77 你完了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1844,
+        "media_key": "3_2125381845919662080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7fhzIbAAASICr.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2125381880761770203",
+        "created_at": "2026-11-25T00:55:03.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T01:55:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125392789500526838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2100559458388811776",
+              "start": 0,
+              "username": "tarooti77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125392789500526838",
+        "in_reply_to_user_id": "2100559458388811776",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125381880761770203",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tarooti77 你完了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125381845919662080"
+          ]
+        },
+        "author_id": "2100559458388811776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125381880761770203",
+        "created_at": "2026-11-25T00:11:42.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T01:11:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125381880761770203"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/22ePqDOSyc",
+              "end": 26,
+              "expanded_url": "https://x.com/tarooti77/status/2125381880761770203/photo/1",
+              "media_key": "3_2125381845919662080",
+              "start": 3,
+              "url": "https://t.co/22ePqDOSyc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125381880761770203",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125381845919662080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好甜 https://t.co/22ePqDOSyc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125392789500526838",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1620,
+          "following_count": 86,
+          "like_count": 19653,
+          "listed_count": 2,
+          "media_count": 774,
+          "tweet_count": 6994
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T12:18:23.000Z",
+        "description": "痛苦只是流经我 我接受 我成长",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/chicken527ovo",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/chicken527ovo",
+                "start": 0,
+                "url": "https://t.co/CMr0HhUxT8"
+              }
+            ]
+          }
+        },
+        "id": "2100559458388811776",
+        "is_identity_verified": false,
+        "location": "锁推不要关注我！匿名箱↓",
+        "most_recent_tweet_id": "2125390506050109612",
+        "name": "山雀",
+        "pinned_tweet_id": "2105131879691341898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100559458388811776/1794885534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122529877601701888/9NUnmVJy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 40,
+          "like_count": 1625,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 506
+        },
+        "url": "https://t.co/CMr0HhUxT8",
+        "username": "tarooti77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

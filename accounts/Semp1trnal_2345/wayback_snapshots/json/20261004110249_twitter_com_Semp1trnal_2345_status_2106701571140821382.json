@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2106701571140821382",
+    "created_at": "2026-10-04T11:02:49.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T12:02:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106701571140821382"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lik3ovo/status…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/lik3ovo/status/2106445916131737805",
+          "start": 2,
+          "url": "https://t.co/3yQbg6s0Li"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106701571140821382",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106445916131737805",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "接 https://t.co/3yQbg6s0Li"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2106701571140821382",
+        "created_at": "2026-10-04T11:02:49.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T12:02:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106701571140821382"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lik3ovo/status…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/lik3ovo/status/2106445916131737805",
+              "start": 2,
+              "url": "https://t.co/3yQbg6s0Li"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106701571140821382",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106445916131737805",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接 https://t.co/3yQbg6s0Li"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1534778542084726784",
+        "conversation_id": "2106445916131737805",
+        "created_at": "2026-10-03T18:06:56.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T19:06:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106445916131737805"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106445916131737805",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 12595,
+          "like_count": 198,
+          "quote_count": 21,
+          "reply_count": 79,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "想象一下 你有一个高需求焦虑型男友 每天晚上非要跟你打电话 睡醒了就立马找你 所有软件换着看你在不在线找不到你就哭着说你不爱我了 无时无刻都要跟你在一起有分离焦虑5分钟不回他 就打电话轰炸你说你出轨了 还有分享欲很强什么事都要和你说……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106701571140821382",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103326067314556928/SUv6AqOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1614,
+          "following_count": 90,
+          "like_count": 18425,
+          "listed_count": 3,
+          "media_count": 718,
+          "tweet_count": 6251
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-09T06:05:06.000Z",
+        "description": "🚪3斤脚皮\n不聊黄会礼貌回问题喜欢回复友善的人(*¯︶¯*)\n分享乱七八糟的幻想碎片\nhttps://t.co/QIgqjY6ovv",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ovo43526",
+                "end": 66,
+                "expanded_url": "https://ngl.link/ovo43526",
+                "start": 43,
+                "url": "https://t.co/QIgqjY6ovv"
+              }
+            ]
+          }
+        },
+        "id": "1534778542084726784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106693642341748974",
+        "name": "6:00AM",
+        "pinned_tweet_id": "2105247814708265073",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1534778542084726784/1790577075",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104458848958652416/p7YEmWHT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 65,
+          "like_count": 97,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 282
+        },
+        "url": "",
+        "username": "lik3ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

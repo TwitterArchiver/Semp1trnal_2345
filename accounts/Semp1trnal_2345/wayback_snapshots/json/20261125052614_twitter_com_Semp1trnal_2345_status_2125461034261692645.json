@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2124033733393289515",
+    "created_at": "2026-11-25T05:26:14.000Z",
+    "display_text_range": [
+      28,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:26:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125461034261692645"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2036330505512361984",
+          "start": 0,
+          "username": "DongLi46471"
+        },
+        {
+          "end": 27,
+          "id": "2081864863379496960",
+          "start": 13,
+          "username": "BanShouqQueen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125461034261692645",
+    "in_reply_to_user_id": "2036330505512361984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125458483818664009",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DongLi46471 @BanShouqQueen 妈妈"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2124033733393289515",
+        "created_at": "2026-11-25T05:26:14.000Z",
+        "display_text_range": [
+          28,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:26:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125461034261692645"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2036330505512361984",
+              "start": 0,
+              "username": "DongLi46471"
+            },
+            {
+              "end": 27,
+              "id": "2081864863379496960",
+              "start": 13,
+              "username": "BanShouqQueen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125461034261692645",
+        "in_reply_to_user_id": "2036330505512361984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125458483818664009",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DongLi46471 @BanShouqQueen 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2036330505512361984",
+        "conversation_id": "2124033733393289515",
+        "created_at": "2026-11-25T05:16:06.000Z",
+        "display_text_range": [
+          32,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:16:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125458483818664009"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2081864863379496960",
+              "start": 0,
+              "username": "BanShouqQueen"
+            },
+            {
+              "end": 31,
+              "id": "1970515784762859520",
+              "start": 15,
+              "username": "Semp1trnal_2345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125458483818664009",
+        "in_reply_to_user_id": "2081864863379496960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125456946451091593",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BanShouqQueen @Semp1trnal_2345 过了这么久才回是去悼念妳那个逝去的母狗妈妈了吗？那妳赢了臭婊子🤣"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125461034261692645",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1619,
+          "following_count": 86,
+          "like_count": 19664,
+          "listed_count": 2,
+          "media_count": 774,
+          "tweet_count": 7005
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-24T06:33:32.000Z",
+        "description": "Lassen UK，KANADA der EU beitreten！",
+        "id": "2036330505512361984",
+        "is_identity_verified": false,
+        "location": "Frankfurt on the Main, Germany",
+        "most_recent_tweet_id": "2125460116229210272",
+        "name": "UK BACK",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2036330505512361984/1795099536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124901283433705472/bj54UiBX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 24,
+          "like_count": 30,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 38
+        },
+        "url": "",
+        "username": "DongLi46471",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-27T22:25:45.000Z",
+        "description": "背景图是老婆🥺",
+        "id": "2081864863379496960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125456946451091593",
+        "name": "家猫胸围106",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081864863379496960/1788100938",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091520064025735168/Fw6nDhu__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 188,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "BanShouqQueen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2118290993984508219",
+    "created_at": "2026-11-06T05:42:09.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:42:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118579668832121261"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1662757137997778944",
+          "start": 0,
+          "username": "six919303018180"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118579668832121261",
+    "in_reply_to_user_id": "1662757137997778944",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118290993984508219",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@six919303018180 我要笑死了！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2118290978708844544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWubATa8AAen4k.jpg",
+        "width": 472
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2118290993984508219",
+        "created_at": "2026-11-06T05:42:09.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:42:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118579668832121261"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1662757137997778944",
+              "start": 0,
+              "username": "six919303018180"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118579668832121261",
+        "in_reply_to_user_id": "1662757137997778944",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118290993984508219",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@six919303018180 我要笑死了！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118290978708844544"
+          ]
+        },
+        "author_id": "1662757137997778944",
+        "conversation_id": "2118290993984508219",
+        "created_at": "2026-11-05T10:35:03.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:35:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118290993984508219"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J0fSfsQg3n",
+              "end": 39,
+              "expanded_url": "https://x.com/six919303018180/status/2118290993984508219/photo/1",
+              "media_key": "3_2118290978708844544",
+              "start": 16,
+              "url": "https://t.co/J0fSfsQg3n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118290993984508219",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118290978708844544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6711,
+          "like_count": 97,
+          "quote_count": 0,
+          "reply_count": 24,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你们都是假吃，忧郁神才是真吃。 https://t.co/J0fSfsQg3n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118579668832121261",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1597,
+          "following_count": 91,
+          "like_count": 19217,
+          "listed_count": 3,
+          "media_count": 759,
+          "tweet_count": 6679
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-28T09:46:45.000Z",
+        "description": "祝你做个好梦",
+        "id": "1662757137997778944",
+        "is_identity_verified": false,
+        "location": "不接推广",
+        "most_recent_tweet_id": "2118577769596780577",
+        "name": "玻璃熏纱",
+        "pinned_tweet_id": "2096610769085628706",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662757137997778944/1770211558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118265370469707776/nfyRxw0i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3018,
+          "following_count": 436,
+          "like_count": 63122,
+          "listed_count": 1,
+          "media_count": 342,
+          "tweet_count": 16174
+        },
+        "url": "",
+        "username": "six919303018180",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

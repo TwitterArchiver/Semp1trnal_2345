@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2114951148029485281",
+    "created_at": "2026-10-27T05:23:42.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T06:23:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114951148029485281"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2079571798740652032",
+          "start": 3,
+          "username": "Lei070825"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114951148029485281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 149
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114434282668314838",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lei070825: 我操 我居然不是任何一个人的唯一"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2114951148029485281",
+        "created_at": "2026-10-27T05:23:42.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T06:23:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114951148029485281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2079571798740652032",
+              "start": 3,
+              "username": "Lei070825"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114951148029485281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 149
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114434282668314838",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lei070825: 我操 我居然不是任何一个人的唯一"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079571798740652032",
+        "conversation_id": "2114434282668314838",
+        "created_at": "2026-10-25T19:09:51.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T20:09:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114434282668314838"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114434282668314838",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 23740,
+          "like_count": 757,
+          "quote_count": 25,
+          "reply_count": 103,
+          "retweet_count": 149
+        },
+        "reply_settings": "everyone",
+        "text": "我操 我居然不是任何一个人的唯一"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114951148029485281",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1591,
+          "following_count": 90,
+          "like_count": 19089,
+          "listed_count": 3,
+          "media_count": 751,
+          "tweet_count": 6567
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T14:19:53.000Z",
+        "description": "只有一个泪\n不要因为任何事内耗 只有你可以在意你自己好宝宝",
+        "id": "2079571798740652032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114442468280430902",
+        "name": "Lei",
+        "pinned_tweet_id": "2111094515016827087",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079571798740652032/1789280616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109628247894056960/dSwQ-TNe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 39,
+          "like_count": 61,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 129
+        },
+        "url": "",
+        "username": "Lei070825",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

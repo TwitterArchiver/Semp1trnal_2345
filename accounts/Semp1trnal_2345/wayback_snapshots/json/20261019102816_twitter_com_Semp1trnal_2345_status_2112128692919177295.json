@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2112124338233372680",
+    "created_at": "2026-10-19T10:28:16.000Z",
+    "display_text_range": [
+      12,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:28:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112128692919177295"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1734982674593501189",
+          "start": 0,
+          "username": "gexry23454"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112128692919177295",
+    "in_reply_to_user_id": "1734982674593501189",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112124338233372680",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gexry23454 珀莱雅双抗 科颜氏安白瓶 hbn发光水 而且要少吃糖好好防晒"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2112124338233372680",
+        "created_at": "2026-10-19T10:28:16.000Z",
+        "display_text_range": [
+          12,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:28:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112128692919177295"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1734982674593501189",
+              "start": 0,
+              "username": "gexry23454"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112128692919177295",
+        "in_reply_to_user_id": "1734982674593501189",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112124338233372680",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gexry23454 珀莱雅双抗 科颜氏安白瓶 hbn发光水 而且要少吃糖好好防晒"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1734982674593501189",
+        "conversation_id": "2112124338233372680",
+        "created_at": "2026-10-19T10:10:58.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:10:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112124338233372680"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112124338233372680",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我真得求一下男生护肤教程 感觉自己肤色不均怎么改善呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112128692919177295",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1600,
+          "following_count": 90,
+          "like_count": 19105,
+          "listed_count": 3,
+          "media_count": 744,
+          "tweet_count": 6499
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-13T17:04:50.000Z",
+        "description": "妈的这里是地狱吗",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gexry",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gexry",
+                "start": 0,
+                "url": "https://t.co/mwSrRQlsRa"
+              }
+            ]
+          }
+        },
+        "id": "1734982674593501189",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2112124338233372680",
+        "name": "gexry",
+        "pinned_tweet_id": "2103934855012876706",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1734982674593501189/1784398894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875742782511304704/vHy_WszN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 167,
+          "like_count": 1948,
+          "listed_count": 2,
+          "media_count": 60,
+          "tweet_count": 633
+        },
+        "url": "https://t.co/mwSrRQlsRa",
+        "username": "gexry23454",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

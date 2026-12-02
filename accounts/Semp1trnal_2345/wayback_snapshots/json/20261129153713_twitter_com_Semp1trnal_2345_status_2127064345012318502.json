@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2127058532348674536",
+    "created_at": "2026-11-29T15:37:13.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:37:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127064345012318502"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2090111841947320320",
+          "start": 0,
+          "username": "WanoYoruuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127064345012318502",
+    "in_reply_to_user_id": "2090111841947320320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127064052467900495",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WanoYoruuu 你是小wano"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2127058532348674536",
+        "created_at": "2026-11-29T15:37:13.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127064345012318502"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2090111841947320320",
+              "start": 0,
+              "username": "WanoYoruuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127064345012318502",
+        "in_reply_to_user_id": "2090111841947320320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127064052467900495",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WanoYoruuu 你是小wano"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090111841947320320",
+        "conversation_id": "2127058532348674536",
+        "created_at": "2026-11-29T15:36:03.000Z",
+        "display_text_range": [
+          17,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:36:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127064052467900495"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1970515784762859520",
+              "start": 0,
+              "username": "Semp1trnal_2345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127064052467900495",
+        "in_reply_to_user_id": "1970515784762859520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127058532348674536",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Semp1trnal_2345 那我喜欢你怎么办 我还是人吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127064345012318502",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1623,
+          "following_count": 82,
+          "like_count": 19847,
+          "listed_count": 2,
+          "media_count": 781,
+          "tweet_count": 7082
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T16:27:04.000Z",
+        "description": "小号：@Whotfiswano\n小小号：@Wanoyoruuuu\nig：https://t.co/3qErZZWqqm\nngl：https://t.co/9sypNegmqk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "Whotfiswano"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Wanoyoruuuu"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "instagram.com/wanoyoru?igsi=…",
+                "end": 59,
+                "expanded_url": "https://www.instagram.com/wanoyoru?igsi=emc0dmZyYmNmdWc0&utm_source=qr",
+                "start": 36,
+                "url": "https://t.co/3qErZZWqqm"
+              },
+              {
+                "display_url": "ngl.link/wanoyoru",
+                "end": 87,
+                "expanded_url": "https://ngl.link/wanoyoru",
+                "start": 64,
+                "url": "https://t.co/9sypNegmqk"
+              }
+            ]
+          }
+        },
+        "id": "2090111841947320320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127064183724478866",
+        "name": "Wano",
+        "pinned_tweet_id": "2124007970380165187",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090113729774096384/zD8bvaDp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4143,
+          "following_count": 164,
+          "like_count": 15185,
+          "listed_count": 3,
+          "media_count": 308,
+          "tweet_count": 5590
+        },
+        "url": "",
+        "username": "WanoYoruuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

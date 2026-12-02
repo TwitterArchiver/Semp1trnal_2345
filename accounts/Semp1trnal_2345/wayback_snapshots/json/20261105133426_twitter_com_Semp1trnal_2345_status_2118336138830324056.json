@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2118336138830324056",
+    "created_at": "2026-11-05T13:34:26.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:34:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118336138830324056"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/eid112473/stat…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/eid112473/status/2118207211944255922",
+          "start": 25,
+          "url": "https://t.co/ldbxEp91ZQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118336138830324056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118207211944255922",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我会一直玩推特，直到哪天我成为了某个人的全世界。 https://t.co/ldbxEp91ZQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2118336138830324056",
+        "created_at": "2026-11-05T13:34:26.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:34:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118336138830324056"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/eid112473/stat…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/eid112473/status/2118207211944255922",
+              "start": 25,
+              "url": "https://t.co/ldbxEp91ZQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118336138830324056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118207211944255922",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我会一直玩推特，直到哪天我成为了某个人的全世界。 https://t.co/ldbxEp91ZQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692544742268227584",
+        "conversation_id": "2118207211944255922",
+        "created_at": "2026-11-05T05:02:08.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:02:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118207211944255922"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tianlangjma/st…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/tianlangjma/status/2118151487973179730",
+              "start": 25,
+              "url": "https://t.co/TKlIZScOvL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118207211944255922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 348,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118151487973179730",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我会一直玩推特，直到哪天我成为了某个人的全世界。 https://t.co/TKlIZScOvL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118336138830324056",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1596,
+          "following_count": 91,
+          "like_count": 19184,
+          "listed_count": 3,
+          "media_count": 758,
+          "tweet_count": 6667
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-18T14:31:37.000Z",
+        "description": "06/ENFJ/射手/超级喜欢给别人评论 当朋友圈发 /清水推 /🚪纯绿88可闲聊/不约不聊不线下/爱蛇女/帖子里会有小蛇恐蛇勿入 \n防走丢@die112473",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 70,
+                "username": "die112473"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/eid112473",
+                "end": 23,
+                "expanded_url": "https://ngl.link/eid112473",
+                "start": 0,
+                "url": "https://t.co/j8X3bTl82H"
+              }
+            ]
+          }
+        },
+        "id": "1692544742268227584",
+        "is_identity_verified": false,
+        "location": "男同之都",
+        "most_recent_tweet_id": "2118306546543407431",
+        "name": "霁月",
+        "pinned_tweet_id": "2088201781973331984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692544742268227584/1692369811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079539262740197376/DgN69rhP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1721,
+          "following_count": 175,
+          "like_count": 12759,
+          "listed_count": 4,
+          "media_count": 537,
+          "tweet_count": 3377
+        },
+        "url": "https://t.co/j8X3bTl82H",
+        "username": "Eid112473",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

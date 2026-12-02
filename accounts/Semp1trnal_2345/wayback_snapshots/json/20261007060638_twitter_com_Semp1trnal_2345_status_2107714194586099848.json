@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107714170326331393",
+        "3_2107714170322100224",
+        "3_2107714170380808192"
+      ]
+    },
+    "author_id": "1970515784762859520",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107714194586099848",
+    "created_at": "2026-10-07T06:06:38.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T07:06:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107714194586099848"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/aCjVfKdywh",
+          "end": 30,
+          "expanded_url": "https://x.com/Semp1trnal_2345/status/2107714194586099848/photo/1",
+          "media_key": "3_2107714170326331393",
+          "start": 7,
+          "url": "https://t.co/aCjVfKdywh"
+        },
+        {
+          "display_url": "pic.x.com/aCjVfKdywh",
+          "end": 30,
+          "expanded_url": "https://x.com/Semp1trnal_2345/status/2107714194586099848/photo/1",
+          "media_key": "3_2107714170322100224",
+          "start": 7,
+          "url": "https://t.co/aCjVfKdywh"
+        },
+        {
+          "display_url": "pic.x.com/aCjVfKdywh",
+          "end": 30,
+          "expanded_url": "https://x.com/Semp1trnal_2345/status/2107714194586099848/photo/1",
+          "media_key": "3_2107714170380808192",
+          "start": 7,
+          "url": "https://t.co/aCjVfKdywh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107714194586099848",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107714170326331393"
+      },
+      {
+        "media_key": "3_2107714170322100224"
+      },
+      {
+        "media_key": "3_2107714170380808192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "哦哦哦我耍起 https://t.co/aCjVfKdywh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2107714170326331393",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUAa3upbsAET6n-.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2107714170322100224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUAa3uobIAArqQq.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2107714170380808192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUAa3u2a8AAkFRi.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107714170326331393",
+            "3_2107714170322100224",
+            "3_2107714170380808192"
+          ]
+        },
+        "author_id": "1970515784762859520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107714194586099848",
+        "created_at": "2026-10-07T06:06:38.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:06:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107714194586099848"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aCjVfKdywh",
+              "end": 30,
+              "expanded_url": "https://x.com/Semp1trnal_2345/status/2107714194586099848/photo/1",
+              "media_key": "3_2107714170326331393",
+              "start": 7,
+              "url": "https://t.co/aCjVfKdywh"
+            },
+            {
+              "display_url": "pic.x.com/aCjVfKdywh",
+              "end": 30,
+              "expanded_url": "https://x.com/Semp1trnal_2345/status/2107714194586099848/photo/1",
+              "media_key": "3_2107714170322100224",
+              "start": 7,
+              "url": "https://t.co/aCjVfKdywh"
+            },
+            {
+              "display_url": "pic.x.com/aCjVfKdywh",
+              "end": 30,
+              "expanded_url": "https://x.com/Semp1trnal_2345/status/2107714194586099848/photo/1",
+              "media_key": "3_2107714170380808192",
+              "start": 7,
+              "url": "https://t.co/aCjVfKdywh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107714194586099848",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107714170326331393"
+          },
+          {
+            "media_key": "3_2107714170322100224"
+          },
+          {
+            "media_key": "3_2107714170380808192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哦哦哦我耍起 https://t.co/aCjVfKdywh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107714194586099848",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103326067314556928/SUv6AqOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1615,
+          "following_count": 89,
+          "like_count": 18569,
+          "listed_count": 3,
+          "media_count": 728,
+          "tweet_count": 6318
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

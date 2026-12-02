@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2105886925534249425",
+    "created_at": "2026-10-02T05:10:46.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T06:10:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105888196152463667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1863041923604180992",
+          "start": 0,
+          "username": "leow_0508"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105888196152463667",
+    "in_reply_to_user_id": "1863041923604180992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105886925534249425",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@leow_0508 这是啥？！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105886915497267200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmc_f9bkAAR1q_.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105886915505655808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmc_f_bkAAVBsF.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2105886925534249425",
+        "created_at": "2026-10-02T05:10:46.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T06:10:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105888196152463667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1863041923604180992",
+              "start": 0,
+              "username": "leow_0508"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105888196152463667",
+        "in_reply_to_user_id": "1863041923604180992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105886925534249425",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leow_0508 这是啥？！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105886915497267200",
+            "3_2105886915505655808"
+          ]
+        },
+        "author_id": "1863041923604180992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2105886925534249425",
+        "created_at": "2026-10-02T05:05:43.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T06:05:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105886925534249425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6jam4FcoaH",
+              "end": 38,
+              "expanded_url": "https://x.com/leow_0508/status/2105886925534249425/photo/1",
+              "media_key": "3_2105886915497267200",
+              "start": 15,
+              "url": "https://t.co/6jam4FcoaH"
+            },
+            {
+              "display_url": "pic.x.com/6jam4FcoaH",
+              "end": 38,
+              "expanded_url": "https://x.com/leow_0508/status/2105886925534249425/photo/1",
+              "media_key": "3_2105886915505655808",
+              "start": 15,
+              "url": "https://t.co/6jam4FcoaH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105886925534249425",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105886915497267200"
+          },
+          {
+            "media_key": "3_2105886915505655808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "宁波人就应该学会煮宁波汤圆😋 https://t.co/6jam4FcoaH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105888196152463667",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103326067314556928/SUv6AqOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1604,
+          "following_count": 90,
+          "like_count": 18209,
+          "listed_count": 3,
+          "media_count": 714,
+          "tweet_count": 6185
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-01T02:06:44.000Z",
+        "description": "性别男，爱好女，直男。希望我的帖子能给大家带来快乐，祝大家天天开心😸♉️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=ghdd8He6",
+                "start": 0,
+                "url": "https://t.co/Xw6PlaQkvI"
+              }
+            ]
+          }
+        },
+        "id": "1863041923604180992",
+        "is_identity_verified": false,
+        "location": "宁波&温州",
+        "most_recent_tweet_id": "2105887524568862967",
+        "name": "Leo",
+        "pinned_tweet_id": "2000249230217400738",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863041923604180992/1747066114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008588539517452288/G6hNRWsH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4957,
+          "following_count": 6463,
+          "like_count": 49844,
+          "listed_count": 6,
+          "media_count": 622,
+          "tweet_count": 9887
+        },
+        "url": "https://t.co/Xw6PlaQkvI",
+        "username": "leow_0508",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

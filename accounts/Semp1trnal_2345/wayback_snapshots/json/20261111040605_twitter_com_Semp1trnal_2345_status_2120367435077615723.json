@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1129067985451118593",
+          "name": "Physical Education"
+        }
+      }
+    ],
+    "conversation_id": "2120367435077615723",
+    "created_at": "2026-11-11T04:06:05.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T05:06:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120367435077615723"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xxxxxwze8/stat…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/xxxxxwze8/status/2120077135297831383",
+          "start": 18,
+          "url": "https://t.co/0QYeYhisga"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120367435077615723",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120077135297831383",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "竟然会觉得一群像乞丐一样的人有魅力 https://t.co/0QYeYhisga"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1129067985451118593",
+              "name": "Physical Education"
+            }
+          }
+        ],
+        "conversation_id": "2120367435077615723",
+        "created_at": "2026-11-11T04:06:05.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T05:06:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120367435077615723"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xxxxxwze8/stat…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/xxxxxwze8/status/2120077135297831383",
+              "start": 18,
+              "url": "https://t.co/0QYeYhisga"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120367435077615723",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120077135297831383",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "竟然会觉得一群像乞丐一样的人有魅力 https://t.co/0QYeYhisga"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2027219016759267328",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1129067985451118593",
+              "name": "Physical Education"
+            }
+          }
+        ],
+        "conversation_id": "2120077135297831383",
+        "created_at": "2026-11-10T08:52:32.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:52:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120077135297831383"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120077135297831383",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 23949,
+          "like_count": 267,
+          "quote_count": 6,
+          "reply_count": 91,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "我莫名觉得美术生比音乐生体育生更有魅力……\n…….."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120367435077615723",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1586,
+          "following_count": 88,
+          "like_count": 19308,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6744
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T03:08:06.000Z",
+        "description": "约炮聊骚的别关注我哈\n别给我发一些带意味的私信，不想看那些内容\n\nhttps://t.co/IwBoR5ZpSY\n只要不过分的问题我都会回答的！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xxxxxwze8",
+                "end": 56,
+                "expanded_url": "https://ngl.link/xxxxxwze8",
+                "start": 33,
+                "url": "https://t.co/IwBoR5ZpSY"
+              }
+            ]
+          }
+        },
+        "id": "2027219016759267328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120150505251062271",
+        "name": "Xxxxx",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2027219016759267328/1783351695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099840149718999040/MfD55cRI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 50,
+          "like_count": 2639,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 1947
+        },
+        "url": "",
+        "username": "Xxxxxwze8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2110412104780108061",
+    "created_at": "2026-10-14T16:47:09.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T17:47:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110412104780108061"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/acehimiko/stat…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/acehimiko/status/2110120314692882605",
+          "start": 6,
+          "url": "https://t.co/uN6EL5YLdG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110412104780108061",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110120314692882605",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我梦中身材 https://t.co/uN6EL5YLdG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7566,
+        "height": 1280,
+        "media_key": "13_2110120295449182208",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110120295449182208/img/Y3L9ce91PH-XW5Cy.jpg",
+        "public_metrics": {
+          "view_count": 24036
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110120295449182208/vid/avc1/320x568/kAcyJmERPp9NSzMG.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110120295449182208/vid/avc1/480x852/bBrooR6nz3nEJ4Ou.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110120295449182208/vid/avc1/720x1280/yc_tgQMwtzm8NVnI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110120295449182208/pl/r_0PIGWRS1j7Ps1q.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2110412104780108061",
+        "created_at": "2026-10-14T16:47:09.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T17:47:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110412104780108061"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/acehimiko/stat…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/acehimiko/status/2110120314692882605",
+              "start": 6,
+              "url": "https://t.co/uN6EL5YLdG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110412104780108061",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110120314692882605",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我梦中身材 https://t.co/uN6EL5YLdG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110120295449182208"
+          ]
+        },
+        "author_id": "2026314454435332096",
+        "conversation_id": "2110120314692882605",
+        "created_at": "2026-10-13T21:27:41.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T22:27:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110120314692882605"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m7Et7WSu4p",
+              "end": 23,
+              "expanded_url": "https://x.com/acehimiko/status/2110120314692882605/video/1",
+              "media_key": "13_2110120295449182208",
+              "start": 0,
+              "url": "https://t.co/m7Et7WSu4p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110120314692882605",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110120295449182208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 929,
+          "impression_count": 61022,
+          "like_count": 6649,
+          "quote_count": 20,
+          "reply_count": 38,
+          "retweet_count": 243
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/m7Et7WSu4p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110412104780108061",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1605,
+          "following_count": 91,
+          "like_count": 18952,
+          "listed_count": 3,
+          "media_count": 741,
+          "tweet_count": 6456
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T15:14:12.000Z",
+        "description": "More of me🤍🩵",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "acehimiko.site",
+                "end": 23,
+                "expanded_url": "https://acehimiko.site/",
+                "start": 0,
+                "url": "https://t.co/Zbn9QrNugU"
+              }
+            ]
+          }
+        },
+        "id": "2026314454435332096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110378289571495987",
+        "name": "Grace",
+        "pinned_tweet_id": "2082903449235259667",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026314454435332096/1771946230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072061574769000449/YZST93Ze_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28570,
+          "following_count": 0,
+          "like_count": 51,
+          "listed_count": 40,
+          "media_count": 87,
+          "tweet_count": 127
+        },
+        "url": "https://t.co/Zbn9QrNugU",
+        "username": "acehimiko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

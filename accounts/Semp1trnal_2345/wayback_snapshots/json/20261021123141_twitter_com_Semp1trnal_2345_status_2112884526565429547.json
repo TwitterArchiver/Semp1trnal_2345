@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2112884526565429547",
+    "created_at": "2026-10-21T12:31:41.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T13:31:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112884526565429547"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tetsu__0819/st…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/tetsu__0819/status/2112712145490383141",
+          "start": 14,
+          "url": "https://t.co/HXjYsj6oz9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112884526565429547",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112712145490383141",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "特别像某个贱人谁懂我说的谁 https://t.co/HXjYsj6oz9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2112884526565429547",
+        "created_at": "2026-10-21T12:31:41.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T13:31:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112884526565429547"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tetsu__0819/st…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/tetsu__0819/status/2112712145490383141",
+              "start": 14,
+              "url": "https://t.co/HXjYsj6oz9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112884526565429547",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112712145490383141",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "特别像某个贱人谁懂我说的谁 https://t.co/HXjYsj6oz9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914113767245565952",
+        "conversation_id": "2112712145490383141",
+        "created_at": "2026-10-21T01:06:42.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T02:06:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112712145490383141"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112712145490383141",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 18989,
+          "like_count": 990,
+          "quote_count": 6,
+          "reply_count": 37,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得一滴泪最让人讨厌的就是又当又立既要又要，既要装惨逼地雷女又要说自己是家里的小公主，既要当网红圈钱又不愿意收敛一下自己的言行，什么好处都想占，占不到又控诉这个世界好坏。包括那个猫毛刷子的事情，她举的那个例子就不对，猪肉出自养殖场，猫毛也是吗？如果是那我觉得有意见的人会少一大半"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112884526565429547",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1599,
+          "following_count": 92,
+          "like_count": 19100,
+          "listed_count": 3,
+          "media_count": 749,
+          "tweet_count": 6539
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T00:27:56.000Z",
+        "description": "季節はずれだ \n親友@Rinmoon0705",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "Rinmoon0705"
+              }
+            ]
+          }
+        },
+        "id": "1914113767245565952",
+        "is_identity_verified": false,
+        "location": "🛏️",
+        "most_recent_tweet_id": "2112883113135317057",
+        "name": "tetsu",
+        "pinned_tweet_id": "2112342243323621839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914113767245565952/1748351407",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919131525746130944/vfNP3zut_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 580,
+          "like_count": 3934,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 1748
+        },
+        "url": "",
+        "username": "tetsu__0819",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

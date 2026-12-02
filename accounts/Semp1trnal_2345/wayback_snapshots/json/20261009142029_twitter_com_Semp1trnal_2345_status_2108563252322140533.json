@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2108550239947026566",
+    "created_at": "2026-10-09T14:20:29.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:20:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108563252322140533"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1577781285371531264",
+          "start": 0,
+          "username": "Tt777xx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108563252322140533",
+    "in_reply_to_user_id": "1577781285371531264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108550239947026566",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tt777xx 哦哦我吗。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2108550239947026566",
+        "created_at": "2026-10-09T14:20:29.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:20:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108563252322140533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1577781285371531264",
+              "start": 0,
+              "username": "Tt777xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108563252322140533",
+        "in_reply_to_user_id": "1577781285371531264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108550239947026566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tt777xx 哦哦我吗。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1577781285371531264",
+        "conversation_id": "2108550239947026566",
+        "created_at": "2026-10-09T13:28:46.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:28:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108550239947026566"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108550239947026566",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 422,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真的厌蠢 看到没有逻辑性的话一股无名火 跟朋友聊天有时候都不知道是真的蠢还是在装呆萌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108563252322140533",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1603,
+          "following_count": 91,
+          "like_count": 18723,
+          "listed_count": 3,
+          "media_count": 739,
+          "tweet_count": 6389
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-05T22:02:38.000Z",
+        "description": "我就是一个理想主义产下的矛盾体 在大环境下无感能否吸引你\ngay离我远点 想了解我看完我的帖子吧 私信找我玩 这个号没有暴露癖了\n匿名问答：https://t.co/V0d3zRHMG8",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tt752706",
+                "end": 93,
+                "expanded_url": "https://ngl.link/tt752706",
+                "start": 70,
+                "url": "https://t.co/V0d3zRHMG8"
+              }
+            ]
+          }
+        },
+        "id": "1577781285371531264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108559590866767993",
+        "name": "Tt7",
+        "pinned_tweet_id": "2103021543563591959",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100453039824072704/ns0nezMC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1128,
+          "following_count": 349,
+          "like_count": 3662,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 1608
+        },
+        "url": "",
+        "username": "Tt777xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

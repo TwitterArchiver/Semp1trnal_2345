@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2120191207670477015",
+    "created_at": "2026-11-10T16:25:49.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T17:25:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120191207670477015"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1865089047057829889",
+          "start": 3,
+          "username": "limin254595"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120191207670477015",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 80
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119847485510496453",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @limin254595: 在我看来等待的感觉和被抛弃的感觉是一样的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2120191207670477015",
+        "created_at": "2026-11-10T16:25:49.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T17:25:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120191207670477015"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1865089047057829889",
+              "start": 3,
+              "username": "limin254595"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120191207670477015",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 80
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119847485510496453",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @limin254595: 在我看来等待的感觉和被抛弃的感觉是一样的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1865089047057829889",
+        "conversation_id": "2119847485510496453",
+        "created_at": "2026-11-09T17:40:00.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119847485510496453"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119847485510496453",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 11219,
+          "like_count": 492,
+          "quote_count": 5,
+          "reply_count": 46,
+          "retweet_count": 80
+        },
+        "reply_settings": "everyone",
+        "text": "在我看来等待的感觉和被抛弃的感觉是一样的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120191207670477015",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1586,
+          "following_count": 88,
+          "like_count": 19308,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6739
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-06T17:41:10.000Z",
+        "description": "🐈‍⬛叫jolin🐈一只叫dobby。还有一只小橘\n希望大家也可以喜欢我的小猫（jolin和我住在一个房间所以jolin会更新的多一些\n\n03/\n\n想说什么不好意思直接联系的可以：https://t.co/bqHsRtL1h9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lishimin340",
+                "end": 113,
+                "expanded_url": "https://ngl.link/lishimin340",
+                "start": 90,
+                "url": "https://t.co/bqHsRtL1h9"
+              }
+            ]
+          }
+        },
+        "id": "1865089047057829889",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120190484085875062",
+        "name": "SIren",
+        "pinned_tweet_id": "2119847485510496453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1865089047057829889/1763863817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102035271697178624/u0REtWS-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 59,
+          "like_count": 7974,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 780
+        },
+        "url": "",
+        "username": "limin254595",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2125530665328546115",
+    "created_at": "2026-11-25T11:14:55.000Z",
+    "display_text_range": [
+      11,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T12:14:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125548785791283320"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2100559458388811776",
+          "start": 0,
+          "username": "tarooti77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125548785791283320",
+    "in_reply_to_user_id": "2100559458388811776",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125542979456942192",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tarooti77 11111111111"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2125530665328546115",
+        "created_at": "2026-11-25T11:14:55.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:14:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125548785791283320"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2100559458388811776",
+              "start": 0,
+              "username": "tarooti77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125548785791283320",
+        "in_reply_to_user_id": "2100559458388811776",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125542979456942192",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tarooti77 11111111111"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100559458388811776",
+        "conversation_id": "2125530665328546115",
+        "created_at": "2026-11-25T10:51:51.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125542979456942192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1970515784762859520",
+              "start": 0,
+              "username": "Semp1trnal_2345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125542979456942192",
+        "in_reply_to_user_id": "1970515784762859520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125538899137298889",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Semp1trnal_2345 扣1发吃播"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125548785791283320",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1619,
+          "following_count": 86,
+          "like_count": 19676,
+          "listed_count": 2,
+          "media_count": 776,
+          "tweet_count": 7013
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T12:18:23.000Z",
+        "description": "痛苦只是流经我 我接受 我成长",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/chicken527ovo",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/chicken527ovo",
+                "start": 0,
+                "url": "https://t.co/CMr0HhUxT8"
+              }
+            ]
+          }
+        },
+        "id": "2100559458388811776",
+        "is_identity_verified": false,
+        "location": "锁推不要关注我！匿名箱↓",
+        "most_recent_tweet_id": "2125543325734424923",
+        "name": "山雀",
+        "pinned_tweet_id": "2105131879691341898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100559458388811776/1794885534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122529877601701888/9NUnmVJy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 41,
+          "like_count": 1654,
+          "listed_count": 1,
+          "media_count": 52,
+          "tweet_count": 522
+        },
+        "url": "https://t.co/CMr0HhUxT8",
+        "username": "tarooti77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

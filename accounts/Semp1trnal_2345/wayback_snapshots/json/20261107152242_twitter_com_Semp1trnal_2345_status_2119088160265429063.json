@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2118777852451750198",
+    "created_at": "2026-11-07T15:22:42.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T16:22:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119088160265429063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1734982674593501189",
+          "start": 0,
+          "username": "gexry23454"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119088160265429063",
+    "in_reply_to_user_id": "1734982674593501189",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118777852451750198",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gexry23454 深圳我来了。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118777843119448064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWdpOPkaYAADq89.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2118777852451750198",
+        "created_at": "2026-11-07T15:22:42.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T16:22:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119088160265429063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1734982674593501189",
+              "start": 0,
+              "username": "gexry23454"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119088160265429063",
+        "in_reply_to_user_id": "1734982674593501189",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118777852451750198",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gexry23454 深圳我来了。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118777843119448064"
+          ]
+        },
+        "author_id": "1734982674593501189",
+        "conversation_id": "2118777852451750198",
+        "created_at": "2026-11-06T18:49:39.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T19:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118777852451750198"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S7Ta4gkpM4",
+              "end": 27,
+              "expanded_url": "https://x.com/gexry23454/status/2118777852451750198/photo/1",
+              "media_key": "3_2118777843119448064",
+              "start": 4,
+              "url": "https://t.co/S7Ta4gkpM4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118777852451750198",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118777843119448064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 486,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我操… https://t.co/S7Ta4gkpM4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119088160265429063",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1592,
+          "following_count": 89,
+          "like_count": 19277,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6708
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-13T17:04:50.000Z",
+        "description": "妈的这里是地狱吗",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gexry",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gexry",
+                "start": 0,
+                "url": "https://t.co/mwSrRQlsRa"
+              }
+            ]
+          }
+        },
+        "id": "1734982674593501189",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2119070549620191276",
+        "name": "gexry",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1734982674593501189/1784398894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875742782511304704/vHy_WszN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 253,
+          "like_count": 2326,
+          "listed_count": 2,
+          "media_count": 83,
+          "tweet_count": 790
+        },
+        "url": "https://t.co/mwSrRQlsRa",
+        "username": "gexry23454",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

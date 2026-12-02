@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2107994543304114386",
+    "created_at": "2026-10-08T00:40:38.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T01:40:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107994543304114386"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2089392324078194688",
+          "start": 3,
+          "username": "5iklY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107994543304114386",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 94
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107504518569271449",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @5iklY: 抱歉 我索取爱的方式就是和你闹别扭 好像只有在冲突里看到你还在包容我 为我妥协我才会心满意足"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2107994543304114386",
+        "created_at": "2026-10-08T00:40:38.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T01:40:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107994543304114386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089392324078194688",
+              "start": 3,
+              "username": "5iklY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107994543304114386",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 94
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107504518569271449",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @5iklY: 抱歉 我索取爱的方式就是和你闹别扭 好像只有在冲突里看到你还在包容我 为我妥协我才会心满意足"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089392324078194688",
+        "conversation_id": "2107504518569271449",
+        "created_at": "2026-10-06T16:13:27.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:13:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107504518569271449"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107504518569271449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 11380,
+          "like_count": 522,
+          "quote_count": 5,
+          "reply_count": 20,
+          "retweet_count": 94
+        },
+        "reply_settings": "everyone",
+        "text": "抱歉 我索取爱的方式就是和你闹别扭 好像只有在冲突里看到你还在包容我 为我妥协我才会心满意足"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107994543304114386",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103326067314556928/SUv6AqOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1609,
+          "following_count": 88,
+          "like_count": 18618,
+          "listed_count": 3,
+          "media_count": 729,
+          "tweet_count": 6331
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T16:44:46.000Z",
+        "description": "我究竟要怎么样才能成为你不舍得失去的人",
+        "id": "2089392324078194688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107970404224823422",
+        "name": "恶劣",
+        "pinned_tweet_id": "2105917383772934553",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089392324078194688/1790921394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107690478842085376/JkJZBXav_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238,
+          "following_count": 55,
+          "like_count": 282,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 161
+        },
+        "url": "",
+        "username": "5iklY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2109804918395875436",
+    "created_at": "2026-10-13T00:34:25.000Z",
+    "display_text_range": [
+      0,
+      234
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T01:34:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109804918395875436"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "A little island world of playful web toys, all in one place. Meme Booth for reverse-meme photo strips, Lettering Studio for your own handwritten font, and more.",
+          "display_url": "hijessie.space",
+          "end": 35,
+          "expanded_url": "https://hijessie.space",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2109220782060732416/wnU62yoN?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2109220782060732416/wnU62yoN?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 12,
+          "status": 200,
+          "title": "hi.jessie",
+          "unwound_url": "https://hijessie.space",
+          "url": "https://t.co/11mAt7f7t6"
+        },
+        {
+          "description": "リアルなだし巻き卵を焼いて巻くブラウザゲーム。うまく焼ければ料亭の味、失敗すると…そうはならんやろ。",
+          "display_url": "waqk.jp/dashimaki/",
+          "end": 63,
+          "expanded_url": "https://waqk.jp/dashimaki/",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2109257217069445120/dq8vXYvx?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2109257217069445120/dq8vXYvx?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 40,
+          "status": 200,
+          "title": "だし巻き",
+          "unwound_url": "https://waqk.jp/dashimaki/",
+          "url": "https://t.co/HeRpXHyakx"
+        },
+        {
+          "display_url": "keifurukawafunnych.com/games/tapioca-…",
+          "end": 92,
+          "expanded_url": "https://keifurukawafunnych.com/games/tapioca-maker/",
+          "images": [
+            {
+              "height": 686,
+              "url": "https://pbs.twimg.com/news_img/2109263206967615488/fvbnYzMb?format=png&name=orig",
+              "width": 686
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2109263206967615488/fvbnYzMb?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 69,
+          "status": 200,
+          "title": "タピオカメーカー",
+          "unwound_url": "https://keifurukawafunnych.com/games/tapioca-maker/",
+          "url": "https://t.co/hkc4YO7bBf"
+        },
+        {
+          "description": "本物の道具と手順で、好きなラテアートを自由に作る3Dシミュレーター。",
+          "display_url": "dezapatto.com/baka/latte/",
+          "end": 121,
+          "expanded_url": "https://dezapatto.com/baka/latte/",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2109492569260670976/jMPlSrAG?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2109492569260670976/jMPlSrAG?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 98,
+          "status": 200,
+          "title": "ラテアート・シミュレーター",
+          "unwound_url": "https://dezapatto.com/baka/latte/",
+          "url": "https://t.co/zyqKFFIC3W"
+        },
+        {
+          "description": "シンプル・パワー・ゲームを作る",
+          "display_url": "zounoashi.com/#/game/karaage",
+          "end": 148,
+          "expanded_url": "https://www.zounoashi.com/#/game/karaage",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2107599069010927617/xCREmoFp?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2107599069010927617/xCREmoFp?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 125,
+          "status": 200,
+          "title": "ゾウノアシゲームズ",
+          "unwound_url": "https://www.zounoashi.com/#/game/karaage",
+          "url": "https://t.co/SO3T1mlk5Q"
+        },
+        {
+          "description": "フライパンに細口ボトルで絵を描いて焼く、3D パンケーキアート・シミュレーター。焼けたら名前をつけて、お皿の写真に。",
+          "display_url": "pancakecanvas.kosukuma.com",
+          "end": 176,
+          "expanded_url": "https://pancakecanvas.kosukuma.com",
+          "start": 153,
+          "status": 200,
+          "title": "Pancake Canvas — 3D パンケーキアート",
+          "unwound_url": "https://pancakecanvas.kosukuma.com",
+          "url": "https://t.co/pE7UF434Ls"
+        },
+        {
+          "description": "画像は端末内だけで処理され、サーバーにはアップされません。 以下の内容に同意のうえ、ご利用ください 作成画像は自由に保存・SNS投稿できます 商用利用（販売・グッズ化など）には、ハップの事前許可が必要です。なお、企業・店舗等の公式SNSアカウントで、自社の商品・サービスを紹介・宣伝する投稿には、許可なく利用できます。 使用する画像は、利用・公開に必要な権利や許可があるものをお選びください 第三者の著作権・肖像権などを侵害する利用や、誹謗中傷、公序良俗に反する利用は禁止します 選択した画像は端末内で処理され、本サービスのサーバーには送信・保存されません 画像を長押しして保存することもできます。",
+          "display_url": "game.hap.ne.jp/comeari_maker/",
+          "end": 205,
+          "expanded_url": "https://game.hap.ne.jp/comeari_maker/",
+          "start": 182,
+          "status": 200,
+          "title": "コメありメーカー",
+          "unwound_url": "https://game.hap.ne.jp/comeari_maker/",
+          "url": "https://t.co/mZmLvbDFSn"
+        },
+        {
+          "display_url": "zounoashi.com/share/omurice/",
+          "end": 234,
+          "expanded_url": "https://zounoashi.com/share/omurice/",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2108569712905035777/mv2kmoxe?format=jpg&name=orig",
+              "width": 600
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2108569712905035777/mv2kmoxe?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 211,
+          "status": 200,
+          "title": "オム文字シミュレーター",
+          "unwound_url": "https://www.zounoashi.com/share/omurice/",
+          "url": "https://t.co/jntBT3Y48t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109804918395875436",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我存一下一会要玩\n刺绣\nhttps://t.co/11mAt7f7t6\n玉子烧\nhttps://t.co/HeRpXHyakx\n珍珠奶茶\nhttps://t.co/hkc4YO7bBf\n咖啡拉花\nhttps://t.co/zyqKFFIC3W\n炸物\nhttps://t.co/SO3T1mlk5Q\n烤薄饼\nhttps://t.co/pE7UF434Ls\n拍拍立得\nhttps://t.co/mZmLvbDFSn\n做蛋包饭\nhttps://t.co/jntBT3Y48t"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2109804918395875436",
+        "created_at": "2026-10-13T00:34:25.000Z",
+        "display_text_range": [
+          0,
+          234
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T01:34:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109804918395875436"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "A little island world of playful web toys, all in one place. Meme Booth for reverse-meme photo strips, Lettering Studio for your own handwritten font, and more.",
+              "display_url": "hijessie.space",
+              "end": 35,
+              "expanded_url": "https://hijessie.space",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2109220782060732416/wnU62yoN?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109220782060732416/wnU62yoN?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 12,
+              "status": 200,
+              "title": "hi.jessie",
+              "unwound_url": "https://hijessie.space",
+              "url": "https://t.co/11mAt7f7t6"
+            },
+            {
+              "description": "リアルなだし巻き卵を焼いて巻くブラウザゲーム。うまく焼ければ料亭の味、失敗すると…そうはならんやろ。",
+              "display_url": "waqk.jp/dashimaki/",
+              "end": 63,
+              "expanded_url": "https://waqk.jp/dashimaki/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2109257217069445120/dq8vXYvx?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109257217069445120/dq8vXYvx?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 40,
+              "status": 200,
+              "title": "だし巻き",
+              "unwound_url": "https://waqk.jp/dashimaki/",
+              "url": "https://t.co/HeRpXHyakx"
+            },
+            {
+              "display_url": "keifurukawafunnych.com/games/tapioca-…",
+              "end": 92,
+              "expanded_url": "https://keifurukawafunnych.com/games/tapioca-maker/",
+              "images": [
+                {
+                  "height": 686,
+                  "url": "https://pbs.twimg.com/news_img/2109263206967615488/fvbnYzMb?format=png&name=orig",
+                  "width": 686
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109263206967615488/fvbnYzMb?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 69,
+              "status": 200,
+              "title": "タピオカメーカー",
+              "unwound_url": "https://keifurukawafunnych.com/games/tapioca-maker/",
+              "url": "https://t.co/hkc4YO7bBf"
+            },
+            {
+              "description": "本物の道具と手順で、好きなラテアートを自由に作る3Dシミュレーター。",
+              "display_url": "dezapatto.com/baka/latte/",
+              "end": 121,
+              "expanded_url": "https://dezapatto.com/baka/latte/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2109492569260670976/jMPlSrAG?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109492569260670976/jMPlSrAG?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 98,
+              "status": 200,
+              "title": "ラテアート・シミュレーター",
+              "unwound_url": "https://dezapatto.com/baka/latte/",
+              "url": "https://t.co/zyqKFFIC3W"
+            },
+            {
+              "description": "シンプル・パワー・ゲームを作る",
+              "display_url": "zounoashi.com/#/game/karaage",
+              "end": 148,
+              "expanded_url": "https://www.zounoashi.com/#/game/karaage",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2107599069010927617/xCREmoFp?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2107599069010927617/xCREmoFp?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 125,
+              "status": 200,
+              "title": "ゾウノアシゲームズ",
+              "unwound_url": "https://www.zounoashi.com/#/game/karaage",
+              "url": "https://t.co/SO3T1mlk5Q"
+            },
+            {
+              "description": "フライパンに細口ボトルで絵を描いて焼く、3D パンケーキアート・シミュレーター。焼けたら名前をつけて、お皿の写真に。",
+              "display_url": "pancakecanvas.kosukuma.com",
+              "end": 176,
+              "expanded_url": "https://pancakecanvas.kosukuma.com",
+              "start": 153,
+              "status": 200,
+              "title": "Pancake Canvas — 3D パンケーキアート",
+              "unwound_url": "https://pancakecanvas.kosukuma.com",
+              "url": "https://t.co/pE7UF434Ls"
+            },
+            {
+              "description": "画像は端末内だけで処理され、サーバーにはアップされません。 以下の内容に同意のうえ、ご利用ください 作成画像は自由に保存・SNS投稿できます 商用利用（販売・グッズ化など）には、ハップの事前許可が必要です。なお、企業・店舗等の公式SNSアカウントで、自社の商品・サービスを紹介・宣伝する投稿には、許可なく利用できます。 使用する画像は、利用・公開に必要な権利や許可があるものをお選びください 第三者の著作権・肖像権などを侵害する利用や、誹謗中傷、公序良俗に反する利用は禁止します 選択した画像は端末内で処理され、本サービスのサーバーには送信・保存されません 画像を長押しして保存することもできます。",
+              "display_url": "game.hap.ne.jp/comeari_maker/",
+              "end": 205,
+              "expanded_url": "https://game.hap.ne.jp/comeari_maker/",
+              "start": 182,
+              "status": 200,
+              "title": "コメありメーカー",
+              "unwound_url": "https://game.hap.ne.jp/comeari_maker/",
+              "url": "https://t.co/mZmLvbDFSn"
+            },
+            {
+              "display_url": "zounoashi.com/share/omurice/",
+              "end": 234,
+              "expanded_url": "https://zounoashi.com/share/omurice/",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2108569712905035777/mv2kmoxe?format=jpg&name=orig",
+                  "width": 600
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2108569712905035777/mv2kmoxe?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 211,
+              "status": 200,
+              "title": "オム文字シミュレーター",
+              "unwound_url": "https://www.zounoashi.com/share/omurice/",
+              "url": "https://t.co/jntBT3Y48t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109804918395875436",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我存一下一会要玩\n刺绣\nhttps://t.co/11mAt7f7t6\n玉子烧\nhttps://t.co/HeRpXHyakx\n珍珠奶茶\nhttps://t.co/hkc4YO7bBf\n咖啡拉花\nhttps://t.co/zyqKFFIC3W\n炸物\nhttps://t.co/SO3T1mlk5Q\n烤薄饼\nhttps://t.co/pE7UF434Ls\n拍拍立得\nhttps://t.co/mZmLvbDFSn\n做蛋包饭\nhttps://t.co/jntBT3Y48t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109804918395875436",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1603,
+          "following_count": 90,
+          "like_count": 18844,
+          "listed_count": 3,
+          "media_count": 741,
+          "tweet_count": 6430
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

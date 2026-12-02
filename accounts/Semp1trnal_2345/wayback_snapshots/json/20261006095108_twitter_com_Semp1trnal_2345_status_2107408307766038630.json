@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2107408307766038630",
+    "created_at": "2026-10-06T09:51:08.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T10:51:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107408307766038630"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2060730525866930176",
+          "start": 3,
+          "username": "endcqbrm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107408307766038630",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107099195278860614",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @endcqbrm: 我还不如当一个蛋仔，每天跟傻子一样嘎哒嘎哒，长得圆不隆冬的，也不用在意形象，看谁不爽就拿咸鱼棒子抽谁，都比这个世界好。我已经受不了现实世界的压力了。一生一世一双人，一嘎一哒一蛋仔。我蛋道遥从此发誓不管鸡蛋鸭蛋荷包蛋我都不会让你一个人嘎哒嘎哒。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2107408307766038630",
+        "created_at": "2026-10-06T09:51:08.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:51:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107408307766038630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2060730525866930176",
+              "start": 3,
+              "username": "endcqbrm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107408307766038630",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107099195278860614",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @endcqbrm: 我还不如当一个蛋仔，每天跟傻子一样嘎哒嘎哒，长得圆不隆冬的，也不用在意形象，看谁不爽就拿咸鱼棒子抽谁，都比这个世界好。我已经受不了现实世界的压力了。一生一世一双人，一嘎一哒一蛋仔。我蛋道遥从此发誓不管鸡蛋鸭蛋荷包蛋我都不会让你一个人嘎哒嘎哒。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060730525866930176",
+        "conversation_id": "2107099195278860614",
+        "created_at": "2026-10-05T13:22:50.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T14:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107099195278860614"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107099195278860614",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 16737,
+          "like_count": 524,
+          "quote_count": 2,
+          "reply_count": 152,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "我还不如当一个蛋仔，每天跟傻子一样嘎哒嘎哒，长得圆不隆冬的，也不用在意形象，看谁不爽就拿咸鱼棒子抽谁，都比这个世界好。我已经受不了现实世界的压力了。一生一世一双人，一嘎一哒一蛋仔。我蛋道遥从此发誓不管鸡蛋鸭蛋荷包蛋我都不会让你一个人嘎哒嘎哒。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107408307766038630",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103326067314556928/SUv6AqOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1610,
+          "following_count": 89,
+          "like_count": 18517,
+          "listed_count": 3,
+          "media_count": 725,
+          "tweet_count": 6300
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T14:30:54.000Z",
+        "description": "每天心里一股无名火 以此来维持体温",
+        "id": "2060730525866930176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107407250486951951",
+        "name": "en",
+        "pinned_tweet_id": "2105235874728288642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060730525866930176/1780330028",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106367878505394176/VpzJeN0M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 822,
+          "following_count": 22,
+          "like_count": 364,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 52
+        },
+        "url": "",
+        "username": "endcqbrm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

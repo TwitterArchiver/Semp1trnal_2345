@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2108876136759661009",
+    "created_at": "2026-10-10T11:03:46.000Z",
+    "display_text_range": [
+      0,
+      129
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T12:03:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108876136759661009"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1670322365912461313",
+          "start": 3,
+          "username": "Seraphinexe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108876136759661009",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108601705151779132",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Seraphinexe: 我没有对不起你吧。我没有跟别人暧昧吧。我没有不公开你吧。我没有不体谅你吧。我没有不回你吧。我没有让你痛苦吧。我没有不哄你吧。我性格再不好也没有对你不好吧。我没有忽略过你吧。我没有怪过你吧。我没有不给你安全感吧。算了。你赢了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2108876136759661009",
+        "created_at": "2026-10-10T11:03:46.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:03:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108876136759661009"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1670322365912461313",
+              "start": 3,
+              "username": "Seraphinexe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108876136759661009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108601705151779132",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Seraphinexe: 我没有对不起你吧。我没有跟别人暧昧吧。我没有不公开你吧。我没有不体谅你吧。我没有不回你吧。我没有让你痛苦吧。我没有不哄你吧。我性格再不好也没有对你不好吧。我没有忽略过你吧。我没有怪过你吧。我没有不给你安全感吧。算了。你赢了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1670322365912461313",
+        "conversation_id": "2108601705151779132",
+        "created_at": "2026-10-09T16:53:17.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T17:53:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108601705151779132"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108601705151779132",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 21940,
+          "like_count": 820,
+          "quote_count": 6,
+          "reply_count": 79,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "我没有对不起你吧。我没有跟别人暧昧吧。我没有不公开你吧。我没有不体谅你吧。我没有不回你吧。我没有让你痛苦吧。我没有不哄你吧。我性格再不好也没有对你不好吧。我没有忽略过你吧。我没有怪过你吧。我没有不给你安全感吧。算了。你赢了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108876136759661009",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1603,
+          "following_count": 91,
+          "like_count": 18745,
+          "listed_count": 3,
+          "media_count": 740,
+          "tweet_count": 6404
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-18T06:47:55.000Z",
+        "description": "有些昨天是今天渴望的明天",
+        "id": "1670322365912461313",
+        "is_identity_verified": false,
+        "location": "柏林",
+        "most_recent_tweet_id": "2108852455857586188",
+        "name": "郁闷的土豆",
+        "pinned_tweet_id": "2070016020941811851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670322365912461313/1791308371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107527583835553792/6xGlo-1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 119,
+          "like_count": 7384,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 743
+        },
+        "url": "",
+        "username": "Seraphinexe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

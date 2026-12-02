@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2118247553871577114",
+    "created_at": "2026-11-05T07:42:26.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T08:42:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118247553871577114"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1684842093523685376",
+          "start": 3,
+          "username": "Q2GVegPWMF3090"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118247553871577114",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 170
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117588923635712426",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Q2GVegPWMF3090: 不好意思这边检测到您似乎一秒钟没有理我，我现在立马把您拉黑删除全网销号，您看可以吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2118247553871577114",
+        "created_at": "2026-11-05T07:42:26.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:42:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118247553871577114"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1684842093523685376",
+              "start": 3,
+              "username": "Q2GVegPWMF3090"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118247553871577114",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 170
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117588923635712426",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Q2GVegPWMF3090: 不好意思这边检测到您似乎一秒钟没有理我，我现在立马把您拉黑删除全网销号，您看可以吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684842093523685376",
+        "conversation_id": "2117588923635712426",
+        "created_at": "2026-11-03T12:05:16.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:05:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117588923635712426"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117588923635712426",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 20433,
+          "like_count": 870,
+          "quote_count": 14,
+          "reply_count": 60,
+          "retweet_count": 170
+        },
+        "reply_settings": "everyone",
+        "text": "不好意思这边检测到您似乎一秒钟没有理我，我现在立马把您拉黑删除全网销号，您看可以吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118247553871577114",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1596,
+          "following_count": 91,
+          "like_count": 19180,
+          "listed_count": 3,
+          "media_count": 758,
+          "tweet_count": 6660
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T08:24:05.000Z",
+        "description": "le 03  170  S/DOM 0.5（更爱当0）不约不约不约\n欢迎女孩子找我聊天。主动起来好吗（不聊骚版）\n属于我的天使女孩在哪里？\n请叫我刺猬小姐",
+        "id": "1684842093523685376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118187876622229824",
+        "name": "请问还有人类吗",
+        "pinned_tweet_id": "2111143600138699029",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684842093523685376/1782821964",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107858019958829056/VMH0Fh3J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 644,
+          "following_count": 304,
+          "like_count": 1126,
+          "listed_count": 2,
+          "media_count": 47,
+          "tweet_count": 511
+        },
+        "url": "",
+        "username": "Q2GVegPWMF3090",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

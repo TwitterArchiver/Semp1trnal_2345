@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2108459758877601913",
+    "created_at": "2026-10-09T07:29:14.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T08:29:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108459758877601913"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2010285694523256832",
+          "start": 3,
+          "username": "mist1837771"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108459758877601913",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108195768276488293",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mist1837771: 我愿意出一块钱购买一个爱我的哥哥"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2108459758877601913",
+        "created_at": "2026-10-09T07:29:14.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T08:29:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108459758877601913"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2010285694523256832",
+              "start": 3,
+              "username": "mist1837771"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108459758877601913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108195768276488293",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mist1837771: 我愿意出一块钱购买一个爱我的哥哥"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2010285694523256832",
+        "conversation_id": "2108195768276488293",
+        "created_at": "2026-10-08T14:00:14.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:00:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108195768276488293"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108195768276488293",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 8191,
+          "like_count": 102,
+          "quote_count": 3,
+          "reply_count": 55,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "我愿意出一块钱购买一个爱我的哥哥"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108459758877601913",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103326067314556928/SUv6AqOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1602,
+          "following_count": 90,
+          "like_count": 18714,
+          "listed_count": 3,
+          "media_count": 738,
+          "tweet_count": 6385
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-11T09:40:44.000Z",
+        "description": "我想我会一直孤单",
+        "id": "2010285694523256832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108441108862943294",
+        "name": "mist",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010285694523256832/1790269279",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102615904165257216/t1OrcEvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 250,
+          "following_count": 30,
+          "like_count": 428,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 1417
+        },
+        "url": "",
+        "username": "mist1837771",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

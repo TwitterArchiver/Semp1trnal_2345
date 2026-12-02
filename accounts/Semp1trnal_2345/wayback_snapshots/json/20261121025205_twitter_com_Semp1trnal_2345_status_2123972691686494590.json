@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2123471598401540260",
+    "created_at": "2026-11-21T02:52:05.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T03:52:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123972691686494590"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2090111841947320320",
+          "start": 0,
+          "username": "WanoYoruuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123972691686494590",
+    "in_reply_to_user_id": "2090111841947320320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123471598401540260",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WanoYoruuu 我越难过这beat越顶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2123471598401540260",
+        "created_at": "2026-11-21T02:52:05.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T03:52:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123972691686494590"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2090111841947320320",
+              "start": 0,
+              "username": "WanoYoruuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123972691686494590",
+        "in_reply_to_user_id": "2090111841947320320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123471598401540260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WanoYoruuu 我越难过这beat越顶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090111841947320320",
+        "conversation_id": "2123471598401540260",
+        "created_at": "2026-11-19T17:40:55.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T18:40:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123471598401540260"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123471598401540260",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7793,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "她是一个满分女但是她喜欢听我在五点二十睡觉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123972691686494590",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 84,
+          "like_count": 19418,
+          "listed_count": 2,
+          "media_count": 763,
+          "tweet_count": 6840
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T16:27:04.000Z",
+        "description": "小号：@Whotfiswano\n小小号：@Wanoyoruuuu\nig：https://t.co/3qErZZWqqm\nngl：https://t.co/9sypNegmqk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "Whotfiswano"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Wanoyoruuuu"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "instagram.com/wanoyoru?igsi=…",
+                "end": 59,
+                "expanded_url": "https://www.instagram.com/wanoyoru?igsi=emc0dmZyYmNmdWc0&utm_source=qr",
+                "start": 36,
+                "url": "https://t.co/3qErZZWqqm"
+              },
+              {
+                "display_url": "ngl.link/wanoyoru",
+                "end": 87,
+                "expanded_url": "https://ngl.link/wanoyoru",
+                "start": 64,
+                "url": "https://t.co/9sypNegmqk"
+              }
+            ]
+          }
+        },
+        "id": "2090111841947320320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123971500030185694",
+        "name": "Wano",
+        "pinned_tweet_id": "2111466181106266505",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090113729774096384/zD8bvaDp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3111,
+          "following_count": 159,
+          "like_count": 13927,
+          "listed_count": 3,
+          "media_count": 279,
+          "tweet_count": 5089
+        },
+        "url": "",
+        "username": "WanoYoruuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

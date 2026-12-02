@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2124033733393289515",
+    "created_at": "2026-11-21T09:27:04.000Z",
+    "display_text_range": [
+      8,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T10:27:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124072090546713030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1972536964986642432",
+          "start": 0,
+          "username": "LwFanu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124072090546713030",
+    "in_reply_to_user_id": "1972536964986642432",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124068823120884058",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LwFanu 哦哦哦何意味。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124068812156706816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXo1VLMWIAAoPuD.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2124033733393289515",
+        "created_at": "2026-11-21T09:27:04.000Z",
+        "display_text_range": [
+          8,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:27:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124072090546713030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1972536964986642432",
+              "start": 0,
+              "username": "LwFanu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124072090546713030",
+        "in_reply_to_user_id": "1972536964986642432",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124068823120884058",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LwFanu 哦哦哦何意味。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124068812156706816"
+          ]
+        },
+        "author_id": "1972536964986642432",
+        "conversation_id": "2124033733393289515",
+        "created_at": "2026-11-21T09:14:05.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:14:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124068823120884058"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1970515784762859520",
+              "start": 0,
+              "username": "Semp1trnal_2345"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4OB96R20yP",
+              "end": 43,
+              "expanded_url": "https://x.com/LwFanu/status/2124068823120884058/photo/1",
+              "media_key": "3_2124068812156706816",
+              "start": 20,
+              "url": "https://t.co/4OB96R20yP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124068823120884058",
+        "in_reply_to_user_id": "1970515784762859520",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2124068812156706816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124033733393289515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Semp1trnal_2345 。。 https://t.co/4OB96R20yP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124072090546713030",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122565815082094592/NprVKE8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1569,
+          "following_count": 84,
+          "like_count": 19465,
+          "listed_count": 2,
+          "media_count": 765,
+          "tweet_count": 6860
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-29T05:40:45.000Z",
+        "description": "🚪52纯绿",
+        "id": "1972536964986642432",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2124070457250918682",
+        "name": "呆点u",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972536964986642432/1795199454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123848215896195072/Td9TFnRX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1362,
+          "following_count": 12,
+          "like_count": 2478,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 1001
+        },
+        "url": "",
+        "username": "LwFanu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

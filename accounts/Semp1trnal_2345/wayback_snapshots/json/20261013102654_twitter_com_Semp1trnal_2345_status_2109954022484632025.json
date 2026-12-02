@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2109954022484632025",
+    "created_at": "2026-10-13T10:26:54.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:26:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109954022484632025"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chi77egg/statu…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/chi77egg/status/2109945012951908502",
+          "start": 10,
+          "url": "https://t.co/PU7XEBV3AW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109954022484632025",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109945012951908502",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "啦啦啦啦啦啦啦啦啦 https://t.co/PU7XEBV3AW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109944881544302592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUgHsNgaEAA1Xhx.jpg",
+        "width": 922
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109944938427490305",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUgHvhaaoAEtr1u.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2109954022484632025",
+        "created_at": "2026-10-13T10:26:54.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:26:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109954022484632025"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chi77egg/statu…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/chi77egg/status/2109945012951908502",
+              "start": 10,
+              "url": "https://t.co/PU7XEBV3AW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109954022484632025",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109945012951908502",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "啦啦啦啦啦啦啦啦啦 https://t.co/PU7XEBV3AW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109944881544302592",
+            "3_2109944938427490305"
+          ]
+        },
+        "author_id": "2100559458388811776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2109945012951908502",
+        "created_at": "2026-10-13T09:51:06.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:51:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109945012951908502"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1970515784762859520",
+              "start": 0,
+              "username": "Semp1trnal_2345"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MRaXi94FcG",
+              "end": 54,
+              "expanded_url": "https://x.com/chi77egg/status/2109945012951908502/photo/1",
+              "media_key": "3_2109944881544302592",
+              "start": 31,
+              "url": "https://t.co/MRaXi94FcG"
+            },
+            {
+              "display_url": "pic.x.com/MRaXi94FcG",
+              "end": 54,
+              "expanded_url": "https://x.com/chi77egg/status/2109945012951908502/photo/1",
+              "media_key": "3_2109944938427490305",
+              "start": 31,
+              "url": "https://t.co/MRaXi94FcG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109945012951908502",
+        "in_reply_to_user_id": "1970515784762859520",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109944881544302592"
+          },
+          {
+            "media_key": "3_2109944938427490305"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@Semp1trnal_2345 \n墨墨给我买了一万个新抓夹 https://t.co/MRaXi94FcG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109954022484632025",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1603,
+          "following_count": 90,
+          "like_count": 18881,
+          "listed_count": 3,
+          "media_count": 741,
+          "tweet_count": 6438
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T12:18:23.000Z",
+        "description": "我是蛋蛋呀？！",
+        "id": "2100559458388811776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109945012951908502",
+        "name": "山雀",
+        "pinned_tweet_id": "2105131879691341898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100559458388811776/1790483386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108481151413440512/BYHKrakC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 22,
+          "like_count": 61,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 74
+        },
+        "url": "",
+        "username": "chi77egg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

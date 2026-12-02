@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2112738373823873043",
+    "created_at": "2026-10-21T02:50:55.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T03:50:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112738373823873043"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2089404598159351809",
+          "start": 3,
+          "username": "Nunkytq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112738373823873043",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 166
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112482912167973287",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nunkytq: 我终于明白了，每个人爱人的方式和浓度是不一样，我不能因为对方没有用我喜欢的方式去爱我就觉得对方不爱我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2112738373823873043",
+        "created_at": "2026-10-21T02:50:55.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T03:50:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112738373823873043"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2089404598159351809",
+              "start": 3,
+              "username": "Nunkytq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112738373823873043",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 166
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112482912167973287",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nunkytq: 我终于明白了，每个人爱人的方式和浓度是不一样，我不能因为对方没有用我喜欢的方式去爱我就觉得对方不爱我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089404598159351809",
+        "conversation_id": "2112482912167973287",
+        "created_at": "2026-10-20T09:55:48.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:55:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112482912167973287"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112482912167973287",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 26199,
+          "like_count": 1193,
+          "quote_count": 22,
+          "reply_count": 86,
+          "retweet_count": 166
+        },
+        "reply_settings": "everyone",
+        "text": "我终于明白了，每个人爱人的方式和浓度是不一样，我不能因为对方没有用我喜欢的方式去爱我就觉得对方不爱我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112738373823873043",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108479216560013312/kfKwYyaD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1599,
+          "following_count": 92,
+          "like_count": 19195,
+          "listed_count": 3,
+          "media_count": 748,
+          "tweet_count": 6536
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T17:34:51.000Z",
+        "description": "",
+        "id": "2089404598159351809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112568534471684231",
+        "name": "Nun",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089404598159351809/1786988252",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089406146641813504/tC2hlxdv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 13,
+          "like_count": 393,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 257
+        },
+        "url": "",
+        "username": "Nunkytq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2105920949325623708",
+    "created_at": "2026-10-02T09:20:19.000Z",
+    "display_text_range": [
+      11,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T10:20:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105950999349506418"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "571485552",
+          "start": 0,
+          "username": "Milkytata"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105950999349506418",
+    "in_reply_to_user_id": "571485552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105934124997632348",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Milkytata 但是其实我觉得她早刷到我了。这样的话岂不是暴露了我也找到她的这件事"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2105920949325623708",
+        "created_at": "2026-10-02T09:20:19.000Z",
+        "display_text_range": [
+          11,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T10:20:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105950999349506418"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "571485552",
+              "start": 0,
+              "username": "Milkytata"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105950999349506418",
+        "in_reply_to_user_id": "571485552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105934124997632348",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Milkytata 但是其实我觉得她早刷到我了。这样的话岂不是暴露了我也找到她的这件事"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "571485552",
+        "conversation_id": "2105920949325623708",
+        "created_at": "2026-10-02T08:13:16.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T09:13:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105934124997632348"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1970515784762859520",
+              "start": 0,
+              "username": "Semp1trnal_2345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105934124997632348",
+        "in_reply_to_user_id": "1970515784762859520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105920949325623708",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Semp1trnal_2345 当然要拉黑了，不然等着她视奸你么。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "💖07｜欢迎小宝宝们找我玩！匿名👉🏻 https://t.co/tJ7j3dfnPE或者https://t.co/K9ll2BLLcW\n\n我的影子@666huanwohao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 73,
+                "username": "666huanwohao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 42,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 19,
+                "url": "https://t.co/tJ7j3dfnPE"
+              },
+              {
+                "display_url": "ngl.link/mooo1ania1",
+                "end": 67,
+                "expanded_url": "https://ngl.link/mooo1ania1",
+                "start": 44,
+                "url": "https://t.co/K9ll2BLLcW"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105950999349506418",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1790329959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103326067314556928/SUv6AqOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1609,
+          "following_count": 91,
+          "like_count": 18230,
+          "listed_count": 3,
+          "media_count": 714,
+          "tweet_count": 6191
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-05-05T03:34:37.000Z",
+        "description": "劝直男搞基 ᕙ(  •̀ ᗜ •́  )🌽ᕗ",
+        "id": "571485552",
+        "is_identity_verified": false,
+        "location": "卖萌店since 2011",
+        "most_recent_tweet_id": "2105934879108276319",
+        "name": "毛茸茸哥哥",
+        "pinned_tweet_id": "2098018317927633355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/571485552/1701917620",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1731675662438834176/CSoebPlP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3839,
+          "following_count": 275,
+          "like_count": 530,
+          "listed_count": 41,
+          "media_count": 26737,
+          "tweet_count": 261125
+        },
+        "url": "",
+        "username": "Milkytata",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

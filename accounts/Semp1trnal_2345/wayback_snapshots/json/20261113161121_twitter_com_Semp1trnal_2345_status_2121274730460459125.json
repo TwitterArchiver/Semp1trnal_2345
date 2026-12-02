@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2121274730460459125",
+    "created_at": "2026-11-13T16:11:21.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:11:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121274730460459125"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2101931833651089409",
+          "start": 3,
+          "username": "qwxxvt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121274730460459125",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3665
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120838819264217530",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qwxxvt: 付き合ってないのに独占欲と嫉妬止まらないのごめんなさい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2121274730460459125",
+        "created_at": "2026-11-13T16:11:21.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:11:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121274730460459125"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2101931833651089409",
+              "start": 3,
+              "username": "qwxxvt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121274730460459125",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3665
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120838819264217530",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qwxxvt: 付き合ってないのに独占欲と嫉妬止まらないのごめんなさい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101931833651089409",
+        "conversation_id": "2120838819264217530",
+        "created_at": "2026-11-12T11:19:12.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:19:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120838819264217530"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120838819264217530",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1087,
+          "impression_count": 428196,
+          "like_count": 19791,
+          "quote_count": 631,
+          "reply_count": 20,
+          "retweet_count": 3665
+        },
+        "reply_settings": "everyone",
+        "text": "付き合ってないのに独占欲と嫉妬止まらないのごめんなさい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121274730460459125",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1582,
+          "following_count": 88,
+          "like_count": 19357,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6766
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-21T07:10:41.000Z",
+        "description": "11",
+        "id": "2101931833651089409",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121260361336946973",
+        "name": "𝄞",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101931833651089409/1793971509",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101932253811265536/z52YDF-Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 11,
+          "like_count": 534,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 103
+        },
+        "url": "",
+        "username": "qwxxvt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

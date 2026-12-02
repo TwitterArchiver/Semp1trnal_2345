@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1970515784762859520",
+    "conversation_id": "2120190968553181353",
+    "created_at": "2026-11-10T16:24:52.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T17:24:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120190968553181353"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2043690935784210432",
+          "start": 3,
+          "username": "vinipp27"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120190968553181353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 58
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119713765830823959",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vinipp27: 在别人评论区看见你了，贱货，跟谁都聊，去当客服吧，取关了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970515784762859520",
+        "conversation_id": "2120190968553181353",
+        "created_at": "2026-11-10T16:24:52.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T17:24:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120190968553181353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2043690935784210432",
+              "start": 3,
+              "username": "vinipp27"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120190968553181353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 58
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119713765830823959",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vinipp27: 在别人评论区看见你了，贱货，跟谁都聊，去当客服吧，取关了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043690935784210432",
+        "conversation_id": "2119713765830823959",
+        "created_at": "2026-11-09T08:48:38.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:48:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119713765830823959"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119713765830823959",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 20132,
+          "like_count": 353,
+          "quote_count": 6,
+          "reply_count": 40,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "在别人评论区看见你了，贱货，跟谁都聊，去当客服吧，取关了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T15:49:22.000Z",
+        "description": "生命一贫如洗死亡却如此丰盈\nhttps://t.co/tJ7j3deQ06",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/mo1ania",
+                "end": 37,
+                "expanded_url": "https://tellonym.me/mo1ania",
+                "start": 14,
+                "url": "https://t.co/tJ7j3deQ06"
+              }
+            ]
+          }
+        },
+        "id": "1970515784762859520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120190978510463223",
+        "name": "喝不喝葡萄酒",
+        "pinned_tweet_id": "2092182232534581509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970515784762859520/1792809963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118620831958134784/7GFqfHrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1586,
+          "following_count": 88,
+          "like_count": 19306,
+          "listed_count": 2,
+          "media_count": 759,
+          "tweet_count": 6735
+        },
+        "url": "",
+        "username": "Semp1trnal_2345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T14:01:38.000Z",
+        "description": "我们的关系好像一直在靠蓝v维系",
+        "id": "2043690935784210432",
+        "is_identity_verified": false,
+        "location": "波普之星",
+        "most_recent_tweet_id": "2120189967968448670",
+        "name": "星之卡比",
+        "pinned_tweet_id": "2118698255374774497",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043690935784210432/1793548339",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043691217251454977/-QoJ9iLb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3147,
+          "following_count": 2991,
+          "like_count": 5404,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 7776
+        },
+        "url": "",
+        "username": "vinipp27",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
